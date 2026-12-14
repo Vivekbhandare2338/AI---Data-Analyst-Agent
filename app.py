@@ -56,6 +56,7 @@ def init_state():
         "last_forecast": None, "last_ml": None, "last_predictions": None,
         "ollama_host": SETTINGS.ollama_host, "ollama_model": SETTINGS.ollama_model,
         "pending_bytes": None, "pending_name": None, "pending_sheets": None,
+        "nav_radio": "Overview",
     }
     for k, v in defaults.items():
         st.session_state.setdefault(k, v)
@@ -81,6 +82,14 @@ def set_dataset(df_original: pd.DataFrame, name: str, source: str):
     database.log_dataset_metadata(SETTINGS.db_path, name, len(df_original),
                                   df_original.shape[1], list(df_original.columns))
     database.log_analysis(SETTINGS.db_path, name, "dataset_loaded", source)
+
+
+def goto(page: str):
+    """Programmatic navigation: stash the target, rerun, and main() applies
+    it to the sidebar radio BEFORE the widget is created (setting widget
+    state after creation would error / be ignored)."""
+    st.session_state["_nav_target"] = page
+    st.rerun()
 
 
 def clear_dataset():
@@ -209,13 +218,13 @@ def page_overview():
     st.markdown("#### Quick actions")
     a, b, c, d = st.columns(4)
     if a.button("Open AI Dashboard", use_container_width=True):
-        st.session_state.page = "AI Dashboard"; st.rerun()
+        goto("AI Dashboard")
     if b.button("Ask the AI Analyst", use_container_width=True):
-        st.session_state.page = "AI Data Analyst"; st.rerun()
+        goto("AI Data Analyst")
     if c.button("Run Automated EDA", use_container_width=True):
-        st.session_state.page = "Automated EDA"; st.rerun()
+        goto("Automated EDA")
     if d.button("Generate a Report", use_container_width=True):
-        st.session_state.page = "Reports"; st.rerun()
+        goto("Reports")
     try:
         hist = database.fetch_history(SETTINGS.db_path, "analysis_history", limit=5)
         if hist:
@@ -811,15 +820,18 @@ def page_settings():
 # --------------------------------------------------------------------------
 def main():
     init_state()
-    # Sync programmatic navigation (buttons) into the radio widget state.
-    if st.session_state.page in PAGES:
-        st.session_state["nav_radio"] = st.session_state.page
+    # Apply button-requested navigation (goto) BEFORE the radio widget is
+    # created. Do NOT sync nav_radio from `page` on every run — that would
+    # overwrite the user's sidebar clicks with the previous page.
+    target = st.session_state.get("_nav_target")
+    if target in PAGES:
+        del st.session_state["_nav_target"]
+        st.session_state["nav_radio"] = target
+        st.session_state.page = target
     with st.sidebar:
         st.title("📊 AI Data Analyst")
         st.caption("Your Intelligent Data Analysis Partner")
-        page = st.radio("Navigation", PAGES, key="nav_radio",
-                        index=PAGES.index(st.session_state.page)
-                        if st.session_state.page in PAGES else 0)
+        page = st.radio("Navigation", PAGES, key="nav_radio")
         st.session_state.page = page
         st.markdown("---")
         status = llm_status()
@@ -832,7 +844,7 @@ def main():
             if st.session_state.df is not None:
                 st.caption(f"{len(st.session_state.df):,} rows × {st.session_state.df.shape[1]} cols")
             if st.button("Replace dataset"):
-                st.session_state.page = "Upload Dataset"; st.rerun()
+                goto("Upload Dataset")
             if st.button("Clear dataset"):
                 clear_dataset(); st.rerun()
         else:
