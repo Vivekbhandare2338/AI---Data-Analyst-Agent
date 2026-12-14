@@ -1,0 +1,624 @@
+OrderID,OrderDate,Category,Product,Region,SalesPerson,Quantity,UnitPrice,Revenue,Profit,CustomerSegment
+ORD-1307,2023-01-03,Electronics,Laptop,North,Sneha Kumar,12,1806.95,332944.64,46772.1,Retail
+ORD-1219,2023-01-04,Apparel,Jeans,Central,Arjun Khan,12,245.94,42835.8,7730.1,Retail
+ORD-1561,2023-01-04,Apparel,Jacket,North,Rohan Khan,2,195.41,7466.62,1889.64,Retail
+ORD-1239,2023-01-07,Apparel,Sneakers,South,Neha Khan,2,254.94,603.37,209.32,Retail
+ORD-1446,2023-01-07,Apparel,Jeans,West,Meera Iyer,8,262.96,2693.15,1028.64,Retail
+ORD-1522,2023-01-07,Grocery,Olive Oil,South,Sneha Kumar,18,37.77,824.94,150.51,Corporate
+ORD-1494,2023-01-09,Electronics,Monitor,West,Neha Patel,3,200.26,740.94,129.72,Retail
+ORD-1538,2023-01-09,Electronics,Laptop,West,Neha Khan,5,2150.27,12987.16,2659.27,Retail
+ORD-1028,2023-01-10,Home,Blanket,Central,Aisha Sharma,6,268.0,1699.97,543.51,Corporate
+ORD-1477,2023-01-13,Apparel,Jeans,West,Aisha Sharma,9,53.7,600.85,210.46,Retail
+ORD-1377,2023-01-19,Home,Lamp,South,Sneha Kumar,6,762.05,5645.77,1439.48,Wholesale
+ORD-1377,2023-01-19,Home,Lamp,South,Sneha Kumar,6,762.05,5645.77,1439.48,Wholesale
+ORD-1054,2023-01-21,Apparel,Sneakers,West,Sneha Sharma,7,37.43,262.06,95.17,Corporate
+ORD-1483,2023-01-21,Electronics,Monitor,North,Karthik Gupta,9,1208.86,14410.88,2035.31,Corporate
+ORD-1322,2023-01-23,Grocery,Rice Bag,South,Neha Khan,20,9.62,216.78,36.86,Retail
+ORD-1268,2023-01-24,Home,Cookware Set,North,Neha Khan,5,282.37,1504.54,426.88,Wholesale
+ORD-1253,2023-01-27,Electronics,Laptop,East,Meera Mehta,9,1406.74,14351.93,2372.19,Retail
+ORD-1119,2023-02-01,Electronics,Laptop,West,Priya Sharma,11,2393.04,27745.93,4808.0,Retail
+ORD-1129,2023-02-01,Electronics,Laptop,Central,Sneha Kumar,2,2040.56,4108.36,827.04,Retail
+ORD-1360,2023-02-01,Apparel,Jeans,East,Rohan Khan,7,149.98,1266.16,328.97,Retail
+ORD-1197,2023-02-02,Apparel,T-Shirt,South,Sneha Sharma,7,221.93,1621.08,565.62,Retail
+ORD-1349,2023-02-05,Apparel,Jeans,North,Rohan Khan,8,266.86,2449.68,742.67,Retail
+ORD-1439,2023-02-07,Home,Cookware Set,Central,Meera Mehta,10,657.61,7978.97,2109.69,Retail
+ORD-1580,2023-02-07,Electronics,Monitor,West,Neha Gupta,9,2950.37,35514.33,4305.57,Corporate
+ORD-1207,2023-02-08,Home,Chair,West,Meera Iyer,4,535.75,2368.06,676.55,Corporate
+ORD-1331,2023-02-08,Apparel,T-Shirt,North,Sneha Kumar,8,72.71,683.62,183.27,Wholesale
+ORD-1578,2023-02-08,Grocery,Spice Kit,North,Rohan Khan,11,16.89,232.21,23.19,Retail
+ORD-1578,2023-02-08,Grocery,Spice Kit,North,Rohan Khan,11,16.89,232.21,23.19,Retail
+ORD-1063,2023-02-12,Grocery,Olive Oil,Central,Priya Sharma,5,38.02,201.48,26.3,Wholesale
+ORD-1165,2023-02-12,Grocery,Olive Oil,East,Meera Mehta,8,7.03,56.9,4.09,Retail
+ORD-1474,2023-02-13,Home,Blanket,East,Aisha Sharma,10,544.2,6350.1,1950.33,Retail
+ORD-1047,2023-02-17,Home,Chair,West,Aisha Sharma,4,551.32,2319.96,449.09,Wholesale
+ORD-1246,2023-02-17,Electronics,Laptop,East,Meera Mehta,12,2723.56,38530.8,6784.51,Retail
+ORD-1009,2023-02-18,Apparel,T-Shirt,South,Neha Khan,3,81.41,242.09,61.62,Retail
+ORD-1339,2023-02-19,Electronics,Monitor,West,Neha Gupta,5,389.83,2373.36,510.9,Retail
+ORD-1554,2023-02-20,Apparel,Jeans,East,Rohan Khan,9,225.85,2588.27,938.06,Retail
+ORD-1323,2023-02-21,Electronics,Smartphone,Central,Priya Sharma,6,2734.22,18149.37,4551.23,Wholesale
+ORD-1297,2023-02-25,Electronics,Smartphone,West,Priya Sharma,4,1899.4,9022.1,1328.84,Retail
+ORD-1555,2023-02-25,Electronics,Tablet,South,Rohan Khan,8,2517.34,24895.31,3662.28,Wholesale
+ORD-1449,2023-02-27,Apparel,Jeans,East,Meera Iyer,9,57.72,602.18,199.66,Retail
+ORD-1170,2023-02-28,Grocery,Rice Bag,West,Karthik Gupta,15,24.39,383.14,75.4,Retail
+ORD-1367,2023-02-28,Grocery,Coffee,East,Neha Khan,8,40.83,370.35,60.17,Retail
+ORD-1516,2023-03-01,Electronics,Tablet,East,Meera Mehta,7,1762.46,16352.95,3713.43,Retail
+ORD-1516,2023-03-01,Electronics,Tablet,East,Meera Mehta,7,1762.46,16352.95,3713.43,Retail
+ORD-1347,2023-03-05,Electronics,Smartphone,North,Arjun Khan,5,1431.27,8123.1,1161.36,Wholesale
+ORD-1271,2023-03-06,Electronics,Tablet,North,Meera Mehta,5,801.43,4701.42,1078.49,Retail
+ORD-1378,2023-03-08,Electronics,Laptop,East,Neha Patel,7,561.01,4694.32,699.35,Retail
+ORD-1513,2023-03-10,Electronics,Laptop,South,Meera Iyer,6,1347.45,9738.12,1789.01,Corporate
+ORD-1419,2023-03-11,Electronics,Tablet,South,Priya Sharma,9,2181.51,23022.49,2979.55,Retail
+ORD-1566,2023-03-11,Grocery,Coffee,Central,Arjun Khan,11,10.12,141.25,25.93,Retail
+ORD-1029,2023-03-12,Electronics,Smartphone,East,Neha Patel,5,796.83,3795.05,591.43,Retail
+ORD-1510,2023-03-12,Electronics,Tablet,South,Rohan Khan,10,1511.51,20216.41,3815.31,Retail
+ORD-1594,2023-03-13,Electronics,Tablet,North,Neha Khan,8,473.43,4766.76,1205.71,Wholesale
+ORD-1372,2023-03-14,Electronics,Monitor,South,Meera Mehta,11,350.3,4641.91,1165.53,Retail
+ORD-1426,2023-03-14,Electronics,Tablet,South,Neha Patel,1,445.06,520.53,73.03,Retail
+ORD-1299,2023-03-16,Apparel,T-Shirt,Central,Arjun Khan,11,122.32,1481.8,467.3,Retail
+ORD-1141,2023-03-17,Apparel,Jacket,West,Rohan Khan,5,104.79,563.83,167.07,Retail
+ORD-1341,2023-03-17,Home,Cookware Set,South,Priya Sharma,1,65.39,74.95,24.15,Retail
+ORD-1021,2023-03-19,Apparel,Sneakers,Central,Arjun Khan,5,138.13,684.95,260.22,Retail
+ORD-1062,2023-03-19,Apparel,Jeans,North,Neha Gupta,7,274.25,1930.34,684.12,Wholesale
+ORD-1052,2023-03-21,Electronics,Headphones,South,Neha Patel,8,2377.49,19606.27,2822.04,Retail
+ORD-1606,2023-03-21,Home,Cookware Set,Central,Sneha Sharma,11,226.38,3395.54,1099.02,Corporate
+ORD-1014,2023-03-22,Home,Lamp,West,Arjun Khan,1,273.71,262.44,68.44,Corporate
+ORD-1350,2023-03-22,Grocery,Coffee,South,Neha Khan,27,58.47,1786.25,83.65,Retail
+ORD-1486,2023-03-23,Electronics,Smartphone,,Sneha Kumar,10,1967.57,24378.86,5976.03,Retail
+ORD-1496,2023-03-23,Electronics,Monitor,South,Meera Mehta,7,2263.93,20839.27,2819.44,Wholesale
+ORD-1081,2023-03-24,Electronics,Tablet,North,Priya Sharma,5,1327.02,6834.36,,Wholesale
+ORD-1374,2023-03-24,Grocery,Coffee,East,Neha Khan,6,59.27,413.84,63.94,Corporate
+ORD-1345,2023-03-25,Apparel,Sneakers,North,Neha Patel,4,47.16,212.3,60.86,Wholesale
+ORD-1251,2023-03-26,Apparel,Jacket,South,Priya Sharma,5,236.21,1380.14,488.7,Wholesale
+ORD-1277,2023-03-26,Apparel,T-Shirt,South,Neha Patel,12,157.68,2251.41,716.38,Retail
+ORD-1609,2023-03-26,Electronics,Smartphone,Central,Arjun Khan,12,2973.02,47977.28,6999.43,Corporate
+ORD-1144,2023-03-28,Grocery,Spice Kit,North,Sneha Kumar,27,29.78,901.38,85.59,Wholesale
+ORD-1254,2023-03-28,Apparel,Jeans,Central,Meera Mehta,7,110.84,817.42,250.3,Retail
+ORD-1431,2023-03-29,Electronics,Headphones,,Neha Gupta,10,316.96,3929.95,730.75,Wholesale
+ORD-1530,2023-03-29,Electronics,Monitor,Central,Priya Sharma,12,1532.39,22124.16,3625.5,Wholesale
+ORD-1465,2023-03-30,Electronics,Headphones,West,Karthik Gupta,4,300.97,1527.22,391.13,Wholesale
+ORD-1577,2023-03-30,Home,Blanket,South,Karthik Gupta,6,576.0,4636.13,989.53,Retail
+ORD-1581,2023-03-31,Electronics,Headphones,West,Sneha Sharma,1,1070.75,1434.62,,Retail
+ORD-1462,2023-04-01,Electronics,Laptop,East,Sneha Kumar,3,455.05,1688.47,331.01,Retail
+ORD-1506,2023-04-02,Electronics,Smartphone,South,Rohan Khan,8,2393.73,24844.72,,Retail
+ORD-1466,2023-04-03,Apparel,Jacket,Central,Aisha Sharma,1,76.09,97.59,24.49,Retail
+ORD-1557,2023-04-03,Electronics,Headphones,East,Neha Gupta,12,1470.31,24027.68,5795.66,Wholesale
+ORD-1319,2023-04-04,Home,Chair,East,Priya Sharma,4,498.51,2420.0,538.32,Retail
+ORD-1285,2023-04-06,Home,Blanket,Central,Neha Gupta,7,517.14,4112.21,1115.97,Retail
+ORD-1286,2023-04-06,Grocery,Coffee,East,Arjun Khan,17,25.3,480.72,19.42,Wholesale
+ORD-1283,2023-04-08,Apparel,Jeans,West,Sneha Sharma,9,286.67,3135.48,1093.3,Corporate
+ORD-1453,2023-04-09,Apparel,Jeans,West,Aisha Sharma,11,274.61,3695.52,975.36,Retail
+ORD-1097,2023-04-11,Home,Lamp,West,Meera Iyer,4,258.41,1108.77,265.48,Wholesale
+ORD-1288,2023-04-12,Grocery,Coffee,North,Arjun Khan,30,48.36,1701.02,81.22,Corporate
+ORD-1004,2023-04-14,Electronics,Monitor,East,Rohan Khan,5,838.12,4401.98,1042.61,Wholesale
+ORD-1353,2023-04-14,Apparel,Jacket,Central,Karthik Gupta,2,183.15,456.85,150.77,Corporate
+ORD-1163,2023-04-17,Electronics,Tablet,East,Meera Iyer,6,2407.86,15006.91,3078.47,Retail
+ORD-1012,2023-04-19,Home,Cookware Set,Central,Aisha Sharma,9,586.96,5419.71,1361.59,Retail
+ORD-1064,2023-04-19,Electronics,Monitor,East,Neha Khan,1,2013.12,2149.23,497.7,Corporate
+ORD-1518,2023-04-19,Home,Cookware Set,West,Neha Gupta,3,473.22,1820.55,472.07,Wholesale
+ORD-1126,2023-04-21,Electronics,Headphones,Central,Karthik Gupta,3,1620.76,5235.57,711.4,Retail
+ORD-1118,2023-04-22,Electronics,Monitor,Central,Sneha Kumar,8,377.96,3292.95,599.71,Corporate
+ORD-1263,2023-04-22,Apparel,Jeans,East,Meera Iyer,9,270.74,2790.0,1077.79,Wholesale
+ORD-1610,2023-04-25,Electronics,Tablet,South,Aisha Sharma,5,571.11,3667.6,517.55,Wholesale
+ORD-1224,2023-04-26,Electronics,Laptop,West,Aisha Sharma,5,1169.25,6218.91,1492.75,Wholesale
+ORD-1391,2023-04-26,Home,Chair,North,Meera Iyer,7,403.47,3461.67,1029.87,Retail
+ORD-1393,2023-04-26,Grocery,Coffee,West,Sneha Sharma,30,45.0,1545.11,289.34,Retail
+ORD-1173,2023-04-27,Apparel,T-Shirt,South,Rohan Khan,7,168.25,1242.01,353.46,Retail
+ORD-1233,2023-05-01,Electronics,Monitor,South,Neha Gupta,1,2879.66,3086.9,402.54,Wholesale
+ORD-1447,2023-05-02,Apparel,Jeans,West,Karthik Gupta,3,98.63,349.8,104.22,Wholesale
+ORD-1546,2023-05-02,Apparel,Jeans,East,Meera Iyer,2,64.25,166.78,65.34,Wholesale
+ORD-1318,2023-05-03,Apparel,T-Shirt,South,Neha Khan,4,290.1,1339.3,420.72,Retail
+ORD-1499,2023-05-09,Electronics,Monitor,North,Sneha Kumar,3,1697.92,6829.17,991.17,Retail
+ORD-1179,2023-05-12,Grocery,Spice Kit,South,Priya Sharma,16,40.33,696.57,85.52,Retail
+ORD-1116,2023-05-14,Home,Cookware Set,South,Arjun Khan,5,492.95,2708.85,523.21,Wholesale
+ORD-1321,2023-05-14,Home,Chair,West,Karthik Gupta,1,132.3,160.6,52.55,Wholesale
+ORD-1332,2023-05-14,Electronics,Headphones,South,Karthik Gupta,6,1538.37,11388.27,1505.92,Retail
+ORD-1454,2023-05-14,Grocery,Rice Bag,West,Meera Mehta,26,34.23,1045.36,122.47,Retail
+ORD-1380,2023-05-15,Grocery,Spice Kit,North,Aisha Sharma,2,49.66,114.53,17.91,Retail
+ORD-1218,2023-05-16,Apparel,Sneakers,West,Aisha Sharma,9,45.46,449.26,111.82,Retail
+ORD-1289,2023-05-16,Electronics,Headphones,South,Neha Patel,7,1478.25,11387.05,2393.27,Retail
+ORD-1293,2023-05-17,Electronics,Smartphone,North,Meera Mehta,5,1229.17,6715.55,1502.63,Retail
+ORD-1057,2023-05-19,Grocery,Coffee,South,Sneha Sharma,23,37.55,823.22,117.59,Retail
+ORD-1104,2023-05-21,Electronics,Laptop,North,Neha Patel,12,901.76,11681.89,2440.78,Wholesale
+ORD-1205,2023-05-21,Electronics,Laptop,Central,Meera Iyer,12,1357.24,17830.95,3726.5,Retail
+ORD-1373,2023-05-21,Home,Chair,East,Priya Sharma,7,442.68,3476.54,1066.18,Corporate
+ORD-1110,2023-05-24,Home,Lamp,North,Neha Patel,12,392.84,4802.5,1130.16,Corporate
+ORD-1147,2023-05-25,Home,Cookware Set,East,Neha Khan,3,728.82,2280.81,600.4,Wholesale
+ORD-1451,2023-05-27,Grocery,Spice Kit,Central,Neha Khan,7,52.7,438.85,46.4,Retail
+ORD-1185,2023-05-28,Electronics,Headphones,East,Neha Gupta,8,1430.9,12392.73,1913.82,Corporate
+ORD-1247,2023-05-28,Electronics,Monitor,North,Neha Patel,6,2800.55,17650.07,2350.02,Retail
+ORD-1601,2023-05-28,Grocery,Coffee,West,Meera Iyer,6,41.85,309.77,44.53,Retail
+ORD-1294,2023-06-05,Home,Blanket,Central,Neha Khan,6,164.73,1168.19,315.99,Retail
+ORD-1088,2023-06-07,Apparel,Sneakers,East,Meera Mehta,2,82.92,170.58,44.15,Wholesale
+ORD-1507,2023-06-07,Home,Lamp,South,Rohan Khan,11,747.45,9808.18,2225.31,Retail
+ORD-1541,2023-06-10,Home,Lamp,East,Neha Khan,9,70.21,791.28,196.55,Retail
+ORD-1187,2023-06-13,Electronics,Headphones,Central,Neha Gupta,7,341.69,2729.42,455.54,Retail
+ORD-1036,2023-06-16,Apparel,Jeans,West,Sneha Sharma,3,193.79,617.1,171.48,Retail
+ORD-1317,2023-06-18,Grocery,Coffee,West,Karthik Gupta,26,12.49,381.23,24.73,Retail
+ORD-1402,2023-06-18,Grocery,Coffee,South,Neha Gupta,18,21.06,450.37,25.68,Wholesale
+ORD-1056,2023-06-19,Apparel,Sneakers,South,Aisha Sharma,11,128.88,1474.55,449.28,Retail
+ORD-1151,2023-06-19,Apparel,Sneakers,North,Priya Sharma,12,65.43,869.23,321.13,Retail
+ORD-1022,2023-06-20,Grocery,Coffee,West,Rohan Khan,4,50.98,214.79,37.76,Retail
+ORD-1169,2023-06-20,Electronics,Monitor,East,Rohan Khan,5,2050.57,10982.03,2359.23,Retail
+ORD-1275,2023-06-20,Apparel,Sneakers,East,Meera Iyer,11,170.47,2254.58,603.59,Retail
+ORD-1255,2023-06-21,Apparel,Sneakers,East,Priya Sharma,5,58.88,321.52,84.67,Retail
+ORD-1375,2023-06-22,Electronics,Tablet,South,Rohan Khan,8,362.44,3356.25,744.39,Wholesale
+ORD-1389,2023-06-24,Grocery,Olive Oil,East,Rohan Khan,2,53.97,135.65,19.82,Corporate
+ORD-1044,2023-06-28,Electronics,Tablet,Central,Neha Patel,7,556.41,4017.17,645.41,Retail
+ORD-1222,2023-07-02,Grocery,Coffee,Central,Meera Iyer,6,53.1,360.24,34.45,Wholesale
+ORD-1409,2023-07-02,Electronics,Tablet,Central,Neha Gupta,11,1166.82,14802.59,3162.77,Wholesale
+ORD-1327,2023-07-04,Apparel,T-Shirt,East,Aisha Sharma,10,155.71,1816.99,548.99,Retail
+ORD-1229,2023-07-08,Home,Blanket,South,Sneha Kumar,7,282.24,2170.61,473.15,Retail
+ORD-1432,2023-07-08,Home,Chair,Central,Neha Patel,11,200.92,2832.58,546.1,Retail
+ORD-1071,2023-07-09,Home,Chair,South,Neha Gupta,12,279.82,3456.11,1009.01,Retail
+ORD-1346,2023-07-09,Apparel,Jacket,West,Karthik Gupta,5,270.57,1506.49,492.71,Retail
+ORD-1511,2023-07-09,Electronics,Laptop,Central,Karthik Gupta,1,1227.92,1614.57,292.16,Wholesale
+ORD-1210,2023-07-10,Electronics,Laptop,East,Neha Patel,3,515.41,1755.26,357.59,Retail
+ORD-1540,2023-07-10,Home,Chair,Central,Rohan Khan,8,726.94,7833.36,1997.9,Retail
+ORD-1161,2023-07-11,Electronics,Laptop,Central,Karthik Gupta,10,1401.87,14768.83,2825.37,Retail
+ORD-1324,2023-07-11,Apparel,Jacket,East,Rohan Khan,11,28.26,358.61,106.37,Corporate
+ORD-1143,2023-07-12,Home,Cookware Set,Central,Rohan Khan,8,720.87,6469.66,1691.59,Retail
+ORD-1495,2023-07-13,Apparel,Sneakers,Central,Priya Sharma,4,102.02,534.24,175.08,Retail
+ORD-1472,2023-07-14,Apparel,Sneakers,South,Sneha Kumar,5,270.41,1615.46,580.57,Wholesale
+ORD-1512,2023-07-14,Electronics,Tablet,West,Meera Mehta,11,2218.81,32888.18,7598.75,Retail
+ORD-1231,2023-07-15,Electronics,Laptop,East,Priya Sharma,8,421.4,3924.9,450.56,Wholesale
+ORD-1508,2023-07-17,Grocery,Rice Bag,West,Karthik Gupta,26,48.37,1561.32,285.23,Wholesale
+ORD-1072,2023-07-18,Home,Cookware Set,South,Karthik Gupta,9,782.22,7307.95,2388.84,Retail
+ORD-1276,2023-07-19,Home,Blanket,Central,Meera Mehta,6,510.75,3696.09,914.92,Wholesale
+ORD-1617,2023-07-19,Apparel,Jacket,South,Karthik Gupta,4,209.08,1144.57,382.51,Retail
+ORD-1504,2023-07-23,Home,Cookware Set,North,Neha Khan,2,457.68,1120.05,304.84,Retail
+ORD-1534,2023-07-24,Home,Cookware Set,South,Neha Gupta,8,513.62,4949.16,1489.24,Corporate
+ORD-1086,2023-07-28,Electronics,Headphones,Central,Meera Iyer,8,1212.98,10187.45,,Corporate
+ORD-1459,2023-07-28,Apparel,Sneakers,Central,Meera Mehta,5,122.38,807.88,245.27,Retail
+ORD-1536,2023-07-28,Electronics,Tablet,Central,Neha Patel,6,1519.33,11242.79,2092.07,Retail
+ORD-1027,2023-07-29,Electronics,Headphones,South,Neha Patel,10,2040.64,20467.54,5107.74,Retail
+ORD-1077,2023-08-01,Electronics,Smartphone,East,Neha Khan,10,1938.88,21136.83,2449.28,Retail
+ORD-1563,2023-08-01,Home,Lamp,South,Meera Iyer,9,45.0,510.12,138.03,Retail
+ORD-1515,2023-08-02,Electronics,Monitor,North,Rohan Khan,10,1225.79,16026.51,1636.21,Wholesale
+ORD-1567,2023-08-03,Electronics,Smartphone,Central,Sneha Sharma,5,2144.93,13625.38,2264.56,Retail
+ORD-1582,2023-08-03,Home,Cookware Set,South,Sneha Kumar,1,606.62,801.64,176.31,Retail
+ORD-1183,2023-08-04,Electronics,Tablet,West,Aisha Sharma,11,327.29,4051.87,576.76,Wholesale
+ORD-1053,2023-08-08,Grocery,Rice Bag,West,Priya Sharma,6,9.43,55.36,8.36,Retail
+ORD-1122,2023-08-09,Home,Blanket,West,Sneha Kumar,11,126.95,1499.36,439.36,Retail
+ORD-1024,2023-08-11,Grocery,Rice Bag,Central,Neha Gupta,24,35.57,850.75,59.88,Retail
+ORD-1595,2023-08-11,Home,Chair,Central,Neha Khan,8,327.97,3517.11,632.51,Wholesale
+ORD-1619,2023-08-11,Electronics,Tablet,North,Neha Gupta,2,266.36,666.4,129.99,Corporate
+ORD-1060,2023-08-12,Electronics,Monitor,East,Karthik Gupta,3,626.67,1907.75,225.69,Retail
+ORD-1329,2023-08-13,Electronics,Tablet,West,Karthik Gupta,12,1694.33,22349.06,5797.85,Corporate
+ORD-1137,2023-08-15,Apparel,Jacket,,Arjun Khan,7,166.71,1298.77,466.69,Retail
+ORD-1436,2023-08-15,Home,Blanket,East,Karthik Gupta,3,768.58,2644.35,553.7,Retail
+ORD-1401,2023-08-16,Home,Lamp,East,Karthik Gupta,8,316.1,2898.26,844.82,Wholesale
+ORD-1529,2023-08-16,Grocery,Coffee,East,Priya Sharma,26,58.41,1966.26,237.44,Retail
+ORD-1588,2023-08-18,Apparel,Jeans,Central,Neha Patel,12,211.65,3447.92,1087.09,Corporate
+ORD-1527,2023-08-21,Electronics,Tablet,North,Neha Khan,7,2663.42,23556.43,5626.52,Wholesale
+ORD-1356,2023-08-22,Home,Chair,East,Neha Gupta,8,276.32,2737.89,765.45,Retail
+ORD-1292,2023-08-23,Home,Blanket,North,Neha Gupta,7,791.0,6514.17,1605.3,Wholesale
+ORD-1517,2023-08-25,Electronics,Tablet,West,Sneha Kumar,4,1050.93,5672.24,655.37,Retail
+ORD-1456,2023-08-27,Home,Lamp,East,Aisha Sharma,7,477.85,3941.43,970.94,Corporate
+ORD-1226,2023-08-28,Apparel,Jacket,Central,Aisha Sharma,1,171.13,181.01,72.22,Wholesale
+ORD-1213,2023-08-30,Electronics,Laptop,North,Rohan Khan,1,2224.07,2376.48,374.36,Retail
+ORD-1313,2023-09-01,Home,Blanket,West,Sneha Sharma,12,685.24,9286.3,1883.55,Corporate
+ORD-1087,2023-09-03,Apparel,Jeans,East,Meera Mehta,2,215.51,417.68,142.35,Retail
+ORD-1242,2023-09-04,Home,Chair,Central,Meera Mehta,2,731.43,1727.79,438.69,Retail
+ORD-1186,2023-09-05,Electronics,Monitor,North,Neha Patel,6,1316.41,8612.56,1007.58,Retail
+ORD-1204,2023-09-06,Apparel,T-Shirt,Central,Sneha Kumar,2,96.05,214.2,71.52,Wholesale
+ORD-1069,2023-09-07,Home,Cookware Set,Central,Karthik Gupta,1,380.61,368.56,75.72,Retail
+ORD-1184,2023-09-08,Apparel,Sneakers,East,Rohan Khan,5,195.61,1083.2,312.32,Retail
+ORD-1037,2023-09-12,Grocery,Olive Oil,South,Neha Gupta,15,48.03,753.34,134.28,Retail
+ORD-1035,2023-09-13,Electronics,Laptop,East,Meera Mehta,1,2717.15,2872.88,383.85,Corporate
+ORD-1524,2023-09-13,Electronics,Smartphone,East,Neha Patel,3,1195.84,4435.34,1074.86,Retail
+ORD-1101,2023-09-14,Grocery,Coffee,East,Sneha Kumar,11,59.32,691.78,74.64,Corporate
+ORD-1154,2023-09-14,Apparel,T-Shirt,West,Karthik Gupta,4,65.38,291.09,76.31,Retail
+ORD-1032,2023-09-15,Home,Lamp,North,Neha Khan,11,194.73,2248.0,563.95,Retail
+ORD-1488,2023-09-15,Apparel,T-Shirt,South,Meera Iyer,1,71.49,85.34,23.69,Retail
+ORD-1074,2023-09-16,Apparel,Sneakers,North,Arjun Khan,8,151.43,1216.9,480.04,Retail
+ORD-1482,2023-09-18,Grocery,Coffee,North,Rohan Khan,5,7.62,48.92,2.43,Wholesale
+ORD-1133,2023-09-19,Apparel,Jacket,East,Arjun Khan,5,22.15,124.16,45.04,Retail
+ORD-1387,2023-09-20,Electronics,Smartphone,West,Neha Patel,9,452.23,4609.56,994.61,Retail
+ORD-1106,2023-09-21,Grocery,Coffee,East,Neha Gupta,18,25.12,497.74,86.05,Corporate
+ORD-1542,2023-09-21,Home,Blanket,North,Meera Mehta,9,219.52,2465.37,443.57,Corporate
+ORD-1067,2023-09-22,Apparel,Jacket,East,Aisha Sharma,6,28.04,164.75,45.13,Wholesale
+ORD-1361,2023-09-22,Electronics,Laptop,East,Sneha Sharma,10,2637.35,31475.23,4881.17,Retail
+ORD-1370,2023-09-22,Home,Chair,East,Neha Khan,3,706.14,2453.15,601.82,Retail
+ORD-1304,2023-09-23,Home,Chair,East,Meera Iyer,6,164.51,1142.29,337.29,Wholesale
+ORD-1608,2023-09-24,Electronics,Laptop,West,Aisha Sharma,12,2784.02,43040.97,9710.19,Retail
+ORD-1280,2023-09-27,Home,Cookware Set,North,Rohan Khan,5,611.02,3656.52,640.46,Corporate
+ORD-1079,2023-09-28,Home,Chair,West,Arjun Khan,8,574.27,4459.22,924.61,Retail
+ORD-1613,2023-09-28,Home,Lamp,North,Meera Iyer,12,200.25,3328.4,594.76,Retail
+ORD-1015,2023-09-29,Apparel,Sneakers,South,Meera Mehta,11,55.21,601.29,197.2,Wholesale
+ORD-1117,2023-09-29,Electronics,Laptop,South,Neha Gupta,4,241.61,1026.62,105.25,Retail
+ORD-1090,2023-10-01,Electronics,Laptop,East,Neha Gupta,7,395.47,2804.53,633.92,Retail
+ORD-1616,2023-10-01,Grocery,Rice Bag,East,Neha Khan,22,28.75,879.01,82.27,Retail
+ORD-1065,2023-10-04,Apparel,Sneakers,West,Priya Sharma,3,62.84,198.43,78.28,Wholesale
+ORD-1550,2023-10-04,Electronics,Monitor,South,Neha Gupta,1,741.13,944.77,240.93,Wholesale
+ORD-1155,2023-10-07,Electronics,Monitor,Central,Meera Iyer,2,2568.5,5345.9,1187.32,Wholesale
+ORD-1444,2023-10-08,Electronics,Headphones,Central,Meera Mehta,2,2015.87,5098.54,935.17,Retail
+ORD-1583,2023-10-08,Apparel,T-Shirt,North,Aisha Sharma,11,236.38,3231.03,852.64,Retail
+ORD-1354,2023-10-10,Electronics,Monitor,South,Aisha Sharma,10,2033.41,24370.73,2583.16,Wholesale
+ORD-1112,2023-10-14,Electronics,Laptop,East,Sneha Kumar,2,1361.68,2977.44,591.03,Retail
+ORD-1605,2023-10-14,Home,Blanket,Central,Arjun Khan,12,147.99,2353.88,723.81,Retail
+ORD-1145,2023-10-17,Grocery,Coffee,West,Karthik Gupta,21,33.82,722.66,72.02,Wholesale
+ORD-1384,2023-10-17,Home,Lamp,North,Rohan Khan,2,358.31,859.95,231.18,Retail
+ORD-1287,2023-10-18,Apparel,Jacket,Central,Aisha Sharma,4,291.08,1331.44,388.33,Retail
+ORD-1490,2023-10-18,Electronics,Monitor,South,Meera Iyer,7,2033.53,17443.2,2434.78,Retail
+ORD-1584,2023-10-18,Electronics,Tablet,South,Meera Iyer,9,1719.08,19770.47,2424.83,Retail
+ORD-1484,2023-10-19,Grocery,Olive Oil,East,Neha Khan,20,15.94,407.58,51.42,Retail
+ORD-1103,2023-10-21,Grocery,Spice Kit,Central,Karthik Gupta,3,47.81,157.58,25.09,Retail
+ORD-1241,2023-10-21,Apparel,T-Shirt,Central,Neha Gupta,9,23.32,241.7,78.73,Wholesale
+ORD-1206,2023-10-22,Grocery,Olive Oil,East,Neha Khan,17,53.31,1016.11,163.54,Retail
+ORD-1535,2023-10-22,Electronics,Laptop,East,Neha Gupta,10,352.71,4776.43,1141.57,Wholesale
+ORD-1568,2023-10-22,Home,Blanket,Central,Karthik Gupta,2,518.02,1344.29,376.65,Retail
+ORD-1159,2023-10-23,Home,Chair,East,Arjun Khan,12,457.09,5971.56,1419.56,Retail
+ORD-1208,2023-10-24,Electronics,Laptop,North,Neha Patel,8,2541.37,21447.37,4715.0,Retail
+ORD-1428,2023-10-24,Apparel,Jacket,Central,Arjun Khan,2,216.25,518.85,166.27,Retail
+ORD-1440,2023-10-25,Home,Chair,West,Meera Mehta,4,318.02,1644.51,434.7,Retail
+ORD-1073,2023-10-27,Electronics,Smartphone,West,Arjun Khan,5,1695.58,8172.8,888.58,Corporate
+ORD-1011,2023-10-28,Electronics,Monitor,South,Rohan Khan,5,2677.41,13738.34,2121.59,Retail
+ORD-1420,2023-10-28,Apparel,Jeans,Central,Meera Mehta,4,117.83,586.52,171.83,Retail
+ORD-1121,2023-10-29,Home,Blanket,Central,Aisha Sharma,6,456.75,2838.16,753.77,Retail
+ORD-1407,2023-10-29,Grocery,Coffee,South,Meera Iyer,10,46.93,560.64,53.18,Retail
+ORD-1102,2023-10-30,Grocery,Rice Bag,West,Neha Patel,14,10.87,160.02,21.12,Retail
+ORD-1266,2023-10-30,Apparel,Sneakers,North,Arjun Khan,6,160.13,1159.73,367.92,Wholesale
+ORD-1412,2023-10-30,Electronics,Smartphone,Central,Sneha Sharma,5,1002.52,5800.01,637.57,Retail
+ORD-1273,2023-11-01,Apparel,T-Shirt,South,Karthik Gupta,8,117.42,1084.17,401.36,Retail
+ORD-1564,2023-11-02,Electronics,Headphones,North,Sneha Sharma,1,607.05,805.38,188.53,Retail
+ORD-1194,2023-11-03,Electronics,Tablet,East,Meera Mehta,6,2807.83,17588.71,4546.66,Wholesale
+ORD-1043,2023-11-04,Home,Cookware Set,West,Karthik Gupta,6,290.95,1799.17,341.73,Retail
+ORD-1261,2023-11-07,Electronics,Smartphone,East,Neha Khan,7,2573.81,20821.68,2545.84,Retail
+ORD-1075,2023-11-08,Electronics,Laptop,South,Arjun Khan,1,1962.45,1922.12,441.67,Retail
+ORD-1533,2023-11-09,Apparel,Jeans,East,Aisha Sharma,6,73.34,570.63,,Wholesale
+ORD-1435,2023-11-10,Electronics,Tablet,,Aisha Sharma,8,741.8,7231.08,1436.2,Retail
+ORD-1080,2023-11-11,Home,Cookware Set,West,Arjun Khan,3,730.39,2128.03,418.26,Retail
+ORD-1252,2023-11-12,Home,Blanket,East,Neha Patel,6,602.14,3989.36,736.61,Retail
+ORD-1128,2023-11-13,Home,Cookware Set,East,Sneha Sharma,1,567.04,573.57,161.99,Retail
+ORD-1061,2023-11-15,Home,Lamp,Central,Sneha Sharma,2,608.42,1285.25,252.17,Corporate
+ORD-1310,2023-11-15,Grocery,Olive Oil,North,Meera Mehta,4,57.47,279.23,49.86,Retail
+ORD-1358,2023-11-15,Apparel,Sneakers,South,Meera Mehta,1,124.69,147.9,39.26,Corporate
+ORD-1503,2023-11-16,Home,Cookware Set,,Neha Khan,4,436.07,2197.28,613.11,Wholesale
+ORD-1552,2023-11-17,Apparel,Sneakers,Central,Neha Gupta,10,237.34,3160.31,950.81,Retail
+ORD-1408,2023-11-18,Home,Chair,South,Sneha Kumar,5,608.8,3854.79,993.18,Wholesale
+ORD-1470,2023-11-20,Electronics,Monitor,East,Meera Mehta,4,1271.49,6484.66,887.03,Retail
+ORD-1235,2023-11-24,Apparel,Jeans,East,Karthik Gupta,2,159.24,369.45,131.37,Retail
+ORD-1284,2023-11-26,Grocery,Spice Kit,West,Rohan Khan,29,11.98,377.74,23.95,Retail
+ORD-1406,2023-11-26,Electronics,Tablet,West,Priya Sharma,2,2482.68,5920.72,1160.98,Corporate
+ORD-1140,2023-11-27,Apparel,Jacket,South,Rohan Khan,10,278.76,3018.35,1200.84,Retail
+ORD-1180,2023-11-27,Grocery,Spice Kit,East,Meera Mehta,18,50.73,945.32,62.72,Corporate
+ORD-1589,2023-11-29,Apparel,Sneakers,West,Sneha Sharma,11,215.89,3045.92,1150.53,Retail
+ORD-1316,2023-12-01,Electronics,Headphones,West,Neha Patel,6,1016.69,7476.81,1217.77,Retail
+ORD-1528,2023-12-01,Apparel,Jeans,South,Sneha Sharma,1,105.34,131.43,43.42,Wholesale
+ORD-1217,2023-12-02,Home,Blanket,North,Neha Khan,4,726.2,3241.98,,Retail
+ORD-1148,2023-12-03,Apparel,Jeans,Central,Arjun Khan,2,186.61,388.28,116.59,Wholesale
+ORD-1544,2023-12-04,Apparel,Sneakers,Central,Meera Iyer,7,180.41,1726.25,665.57,Retail
+ORD-1195,2023-12-06,Apparel,T-Shirt,West,Aisha Sharma,5,218.45,1190.15,288.8,Retail
+ORD-1245,2023-12-06,Electronics,Tablet,North,Meera Mehta,8,679.87,6375.03,1295.31,Corporate
+ORD-1264,2023-12-06,Electronics,Monitor,North,Sneha Sharma,11,2954.1,37482.3,9546.36,Retail
+ORD-1607,2023-12-06,Apparel,Sneakers,East,Neha Patel,8,23.02,243.86,76.83,Retail
+ORD-1572,2023-12-08,Electronics,Headphones,West,Neha Gupta,6,1618.73,13096.69,1548.21,Retail
+ORD-1237,2023-12-12,Electronics,Headphones,West,Neha Gupta,4,1795.41,8018.07,1641.6,Wholesale
+ORD-1095,2023-12-13,Grocery,Coffee,North,Karthik Gupta,4,58.35,241.23,47.06,Corporate
+ORD-1461,2023-12-13,Home,Lamp,South,Priya Sharma,2,761.43,1818.54,425.7,Corporate
+ORD-1020,2023-12-14,Electronics,Laptop,South,Sneha Kumar,11,2029.68,21060.77,3462.8,Retail
+ORD-1167,2023-12-14,Apparel,Jeans,West,Neha Gupta,12,269.06,3451.95,1356.74,Retail
+ORD-1149,2023-12-16,Apparel,Sneakers,South,Sneha Kumar,6,121.31,757.54,297.1,Corporate
+ORD-1379,2023-12-17,Apparel,Sneakers,East,Sneha Kumar,7,166.75,1466.78,585.65,Retail
+ORD-1471,2023-12-17,Home,Lamp,Central,Meera Iyer,5,240.15,1416.31,393.44,Retail
+ORD-1038,2023-12-25,Grocery,Olive Oil,South,Sneha Kumar,9,52.22,454.1,84.9,Retail
+ORD-1281,2023-12-26,Electronics,Tablet,West,Meera Iyer,4,2473.29,11750.96,2280.48,Wholesale
+ORD-1019,2023-12-29,Home,Blanket,West,Rohan Khan,4,653.7,2463.78,,Corporate
+ORD-1575,2023-12-29,Home,Lamp,South,Neha Patel,1,461.93,579.26,162.01,Wholesale
+ORD-1473,2023-12-31,Grocery,Spice Kit,North,Arjun Khan,8,16.37,170.61,29.65,Corporate
+ORD-1166,2024-01-01,Home,Lamp,East,Neha Patel,1,399.78,445.02,89.26,Retail
+ORD-1434,2024-01-01,Electronics,Smartphone,South,Arjun Khan,12,474.97,7061.72,1781.29,Retail
+ORD-1328,2024-01-02,Grocery,Spice Kit,South,Arjun Khan,3,47.82,174.25,20.12,Retail
+ORD-1330,2024-01-03,Grocery,Rice Bag,East,Aisha Sharma,9,14.55,154.84,26.17,Retail
+ORD-1298,2024-01-05,Apparel,Jacket,South,Priya Sharma,9,186.3,2027.9,490.61,Corporate
+ORD-1443,2024-01-05,Electronics,Monitor,West,Rohan Khan,4,940.2,4349.96,578.91,Corporate
+ORD-1136,2024-01-06,Electronics,Laptop,West,Arjun Khan,10,1109.35,11702.71,2461.52,Retail
+ORD-1333,2024-01-09,Electronics,Laptop,East,Neha Gupta,3,2173.15,7903.06,1860.67,Corporate
+ORD-1190,2024-01-10,Electronics,Laptop,West,Sneha Sharma,5,575.02,3229.38,717.62,Retail
+ORD-1192,2024-01-10,Electronics,Smartphone,South,Aisha Sharma,6,470.71,3202.92,494.06,Retail
+ORD-1311,2024-01-13,Apparel,Sneakers,South,Neha Gupta,5,101.65,606.98,169.23,Corporate
+ORD-1371,2024-01-16,Apparel,Jacket,Central,Neha Patel,5,228.38,1345.69,513.91,Retail
+ORD-1500,2024-01-16,Electronics,Monitor,North,Karthik Gupta,7,808.13,6964.67,1587.35,Retail
+ORD-1124,2024-01-17,Apparel,Jeans,Central,Sneha Sharma,2,45.54,90.83,23.2,Retail
+ORD-1250,2024-01-20,Electronics,Monitor,South,Neha Khan,8,2979.24,25823.25,4867.32,Retail
+ORD-1452,2024-01-23,Electronics,Monitor,South,Arjun Khan,8,2119.66,21225.01,2356.29,Retail
+ORD-1202,2024-01-24,Grocery,Coffee,East,Meera Iyer,11,44.69,512.43,75.97,Retail
+ORD-1244,2024-01-24,Home,Blanket,Central,Rohan Khan,11,536.84,6843.25,1265.73,Retail
+ORD-1392,2024-01-24,Grocery,Olive Oil,Central,Sneha Sharma,20,31.55,776.72,53.59,Corporate
+ORD-1559,2024-01-25,Home,Lamp,South,Karthik Gupta,10,781.15,10719.09,2471.7,Retail
+ORD-1455,2024-01-26,Grocery,Olive Oil,Central,Neha Gupta,15,43.37,776.37,130.72,Corporate
+ORD-1221,2024-01-27,Electronics,Monitor,West,Priya Sharma,12,1996.27,27045.84,4523.63,Retail
+ORD-1543,2024-01-27,Electronics,Tablet,Central,Neha Khan,7,1157.0,10634.74,1212.86,Wholesale
+ORD-1089,2024-01-28,Apparel,Jeans,Central,Meera Mehta,8,155.1,1240.08,407.0,Wholesale
+ORD-1092,2024-01-28,Apparel,Jeans,West,Sneha Sharma,4,281.2,1239.32,344.79,Retail
+ORD-1212,2024-01-28,Electronics,Smartphone,West,Neha Patel,6,593.71,4154.02,419.94,Corporate
+ORD-1048,2024-01-29,Electronics,Monitor,West,Sneha Kumar,11,1360.43,15290.22,3286.41,Retail
+ORD-1248,2024-01-29,Electronics,Smartphone,North,Meera Mehta,7,2537.02,20403.64,,Wholesale
+ORD-1295,2024-01-29,Electronics,Headphones,West,Karthik Gupta,3,2710.46,9652.31,1875.75,Wholesale
+ORD-1041,2024-01-30,Electronics,Tablet,South,Neha Patel,7,2402.0,17182.02,3124.17,Retail
+ORD-1422,2024-01-31,Electronics,Headphones,Central,Neha Gupta,7,2679.85,24127.88,6060.88,Retail
+ORD-1348,2024-02-01,Home,Blanket,Central,Neha Khan,10,354.63,4027.97,724.06,Corporate
+ORD-1351,2024-02-02,Apparel,Sneakers,Central,Karthik Gupta,12,109.53,1635.53,410.06,Corporate
+ORD-1368,2024-02-02,Electronics,Laptop,Central,Neha Gupta,5,1592.64,9169.9,1531.1,Corporate
+ORD-1514,2024-02-02,Electronics,Monitor,Central,Aisha Sharma,2,1559.04,3716.29,753.22,Wholesale
+ORD-1576,2024-02-03,Electronics,Smartphone,Central,Arjun Khan,9,1250.67,15350.2,2937.37,Corporate
+ORD-1614,2024-02-04,Apparel,Sneakers,,Meera Iyer,9,153.35,1765.57,616.82,Retail
+ORD-1336,2024-02-05,Electronics,Tablet,North,Meera Iyer,1,697.58,865.64,217.96,Wholesale
+ORD-1259,2024-02-07,Apparel,Jacket,North,Aisha Sharma,4,181.25,799.56,227.75,Retail
+ORD-1403,2024-02-07,Apparel,Jeans,West,Sneha Kumar,4,91.2,422.76,164.38,Wholesale
+ORD-1290,2024-02-10,Apparel,Jacket,South,Priya Sharma,11,43.08,572.01,152.43,Wholesale
+ORD-1489,2024-02-11,Electronics,Tablet,North,Arjun Khan,8,2823.02,28557.7,2976.24,Retail
+ORD-1258,2024-02-12,Electronics,Headphones,East,Neha Gupta,12,1097.86,14276.82,2145.37,Wholesale
+ORD-1460,2024-02-12,Apparel,Jeans,North,Neha Gupta,5,175.38,1157.81,384.88,Retail
+ORD-1262,2024-02-15,Apparel,Sneakers,Central,Sneha Sharma,8,125.56,1209.05,382.88,Wholesale
+ORD-1390,2024-02-15,Electronics,Monitor,West,Neha Patel,6,2252.59,16914.09,2186.3,Wholesale
+ORD-1397,2024-02-17,Electronics,Smartphone,North,Rohan Khan,9,978.84,10230.38,2076.06,Retail
+ORD-1467,2024-02-18,Grocery,Rice Bag,East,Meera Iyer,21,20.21,560.35,63.19,Retail
+ORD-1343,2024-02-24,Grocery,Olive Oil,East,Neha Patel,5,13.64,78.38,15.35,Retail
+ORD-1385,2024-02-24,Electronics,Headphones,South,Sneha Sharma,9,936.38,10733.04,1687.96,Retail
+ORD-1448,2024-02-25,Apparel,T-Shirt,South,Sneha Sharma,4,154.07,769.42,264.34,Retail
+ORD-1612,2024-02-27,Electronics,Monitor,South,Neha Khan,3,606.2,2516.55,554.75,Retail
+ORD-1227,2024-02-28,Home,Cookware Set,East,Sneha Sharma,3,220.05,780.45,197.77,Retail
+ORD-1574,2024-02-28,Apparel,T-Shirt,Central,Neha Patel,9,195.62,2415.13,758.34,Retail
+ORD-1156,2024-02-29,Electronics,Laptop,West,Meera Mehta,8,2749.41,24766.73,6163.83,Retail
+ORD-1105,2024-03-01,Electronics,Smartphone,South,Meera Iyer,3,1221.61,3616.66,532.44,Wholesale
+ORD-1215,2024-03-01,Grocery,Coffee,Central,Neha Khan,16,31.3,571.15,78.2,Wholesale
+ORD-1414,2024-03-02,Home,Cookware Set,Central,Sneha Sharma,11,258.61,3249.23,750.75,Retail
+ORD-1560,2024-03-05,Home,Cookware Set,East,Neha Gupta,3,154.07,573.59,162.86,Wholesale
+ORD-1058,2024-03-07,Electronics,Headphones,North,Rohan Khan,6,1473.16,9300.96,1494.29,Retail
+ORD-1001,2024-03-08,Electronics,Headphones,East,Meera Iyer,1,1849.94,1885.49,236.71,Retail
+ORD-1125,2024-03-09,Apparel,T-Shirt,East,Aisha Sharma,2,112.3,234.03,88.88,Retail
+ORD-1364,2024-03-09,Home,Blanket,East,Rohan Khan,12,756.68,11443.22,3122.15,Retail
+ORD-1602,2024-03-11,Home,Chair,West,Meera Mehta,8,356.05,3952.8,1111.77,Retail
+ORD-1344,2024-03-13,Electronics,Laptop,East,Neha Khan,8,1800.96,16168.42,2550.29,Wholesale
+ORD-1305,2024-03-15,Grocery,Olive Oil,Central,Arjun Khan,5,45.31,270.88,12.11,Retail
+ORD-1168,2024-03-16,Grocery,Spice Kit,Central,Neha Patel,27,33.56,923.22,99.63,Retail
+ORD-1098,2024-03-17,Grocery,Spice Kit,South,Meera Mehta,27,7.53,198.94,19.37,Retail
+ORD-1480,2024-03-18,Home,Blanket,South,Meera Iyer,12,658.78,9592.97,1992.74,Wholesale
+ORD-1425,2024-03-21,Home,Lamp,South,Sneha Sharma,7,697.36,6224.08,1262.82,Retail
+ORD-1597,2024-03-21,Electronics,Headphones,North,Aisha Sharma,11,1796.77,25347.31,6360.48,Retail
+ORD-1302,2024-03-23,Apparel,Jeans,North,Sneha Kumar,11,233.7,3033.94,760.24,Retail
+ORD-1334,2024-03-23,Apparel,Sneakers,East,Meera Iyer,5,48.29,275.98,109.33,Wholesale
+ORD-1016,2024-03-24,Home,Blanket,North,Sneha Kumar,7,581.84,4312.5,1181.54,Retail
+ORD-1171,2024-03-24,Home,Lamp,South,Arjun Khan,1,161.59,166.28,44.43,Retail
+ORD-1257,2024-03-26,Electronics,Headphones,West,Neha Khan,10,1307.94,14515.5,3453.99,Corporate
+ORD-1153,2024-03-27,Home,Blanket,East,Priya Sharma,4,396.45,1667.11,536.04,Retail
+ORD-1279,2024-03-27,Electronics,Tablet,South,Priya Sharma,6,1720.7,11833.73,2616.27,Retail
+ORD-1033,2024-03-28,Electronics,Tablet,West,Meera Mehta,3,209.93,643.32,91.3,Retail
+ORD-1357,2024-03-28,Home,Chair,West,Neha Gupta,7,244.76,2055.27,378.76,Retail
+ORD-1493,2024-03-28,Apparel,Jacket,East,Priya Sharma,8,274.5,2778.56,1024.6,Retail
+ORD-1502,2024-03-29,Home,Chair,North,Sneha Kumar,12,132.69,1945.48,570.8,Retail
+ORD-1382,2024-03-30,Home,Blanket,North,Meera Mehta,1,536.71,604.17,113.9,Retail
+ORD-1487,2024-03-31,Home,Cookware Set,Central,Meera Mehta,10,579.93,7419.19,1583.25,Corporate
+ORD-1265,2024-04-01,Electronics,Headphones,West,Rohan Khan,9,2291.19,23593.11,4530.77,Wholesale
+ORD-1421,2024-04-01,Apparel,Jeans,Central,Aisha Sharma,11,230.6,2890.99,1003.26,Retail
+ORD-1586,2024-04-01,Apparel,Jacket,East,Karthik Gupta,10,70.12,966.24,329.21,Wholesale
+ORD-1618,2024-04-01,Home,Cookware Set,South,Neha Gupta,1,672.08,882.12,,Retail
+ORD-1216,2024-04-02,Home,Cookware Set,North,Aisha Sharma,10,557.06,6458.14,1182.48,Retail
+ORD-1225,2024-04-02,Grocery,Rice Bag,South,Neha Gupta,8,5.86,49.06,6.62,Retail
+ORD-1152,2024-04-04,Home,Chair,Central,Sneha Kumar,10,776.89,8072.11,2339.02,Retail
+ORD-1158,2024-04-04,Grocery,Rice Bag,North,Sneha Sharma,28,30.99,886.44,135.52,Retail
+ORD-1172,2024-04-05,Home,Cookware Set,East,Rohan Khan,10,315.23,3195.81,621.75,Wholesale
+ORD-1558,2024-04-05,Home,Cookware Set,,Meera Mehta,12,164.64,2430.97,457.67,Wholesale
+ORD-1066,2024-04-06,Apparel,Jeans,West,Aisha Sharma,4,110.25,470.21,119.37,Wholesale
+ORD-1076,2024-04-06,Apparel,Sneakers,East,Aisha Sharma,10,186.92,1850.51,598.85,Corporate
+ORD-1404,2024-04-06,Electronics,Monitor,Central,Meera Mehta,11,1360.52,18903.82,3671.31,Retail
+ORD-1479,2024-04-06,Electronics,Smartphone,Central,Meera Iyer,6,2162.0,15937.96,2615.34,Corporate
+ORD-1553,2024-04-07,Apparel,Sneakers,North,Sneha Kumar,12,199.59,3211.62,1038.33,Retail
+ORD-1320,2024-04-08,Home,Chair,North,Rohan Khan,3,237.73,777.87,182.57,Retail
+ORD-1521,2024-04-08,Apparel,Sneakers,West,Sneha Sharma,9,125.02,1514.38,425.02,Wholesale
+ORD-1070,2024-04-09,Apparel,Jacket,East,Neha Patel,12,139.14,1720.89,509.88,Retail
+ORD-1023,2024-04-10,Apparel,Jacket,West,Neha Gupta,7,36.42,237.66,71.88,Corporate
+ORD-1400,2024-04-10,Home,Cookware Set,Central,Aisha Sharma,6,762.27,5757.66,1731.06,Retail
+ORD-1359,2024-04-12,Electronics,Laptop,East,Neha Gupta,4,739.74,3660.15,512.12,Retail
+ORD-1469,2024-04-14,Apparel,Sneakers,Central,Sneha Sharma,8,125.58,1295.72,468.01,Retail
+ORD-1199,2024-04-15,Electronics,Tablet,East,Meera Mehta,9,2054.24,19924.07,5042.18,Retail
+ORD-1260,2024-04-17,Grocery,Spice Kit,West,Neha Patel,26,14.9,440.4,84.77,Wholesale
+ORD-1100,2024-04-21,Apparel,Jacket,Central,Meera Iyer,5,91.11,484.44,185.94,Retail
+ORD-1587,2024-04-21,Home,Chair,North,Neha Gupta,9,549.86,6126.34,1946.0,Retail
+ORD-1234,2024-04-22,Electronics,Tablet,East,Neha Patel,9,2762.35,27065.27,3932.3,Retail
+ORD-1549,2024-04-25,Electronics,Headphones,South,Priya Sharma,8,422.53,4149.22,976.65,Retail
+ORD-1162,2024-04-26,Apparel,T-Shirt,West,Karthik Gupta,9,162.05,1578.94,477.59,Retail
+ORD-1501,2024-04-26,Home,Chair,South,Neha Patel,5,151.03,988.56,179.35,Wholesale
+ORD-1198,2024-04-27,Apparel,T-Shirt,South,Meera Mehta,4,135.63,586.99,213.66,Retail
+ORD-1478,2024-04-27,Apparel,Jacket,East,Meera Iyer,3,261.32,986.52,274.2,Retail
+ORD-1220,2024-04-28,Electronics,Laptop,East,Priya Sharma,1,378.53,443.12,49.21,Retail
+ORD-1051,2024-05-01,Grocery,Coffee,East,Sneha Kumar,19,28.47,544.22,35.63,Wholesale
+ORD-1355,2024-05-01,Home,Cookware Set,East,Sneha Sharma,6,69.47,505.1,89.85,Retail
+ORD-1369,2024-05-02,Home,Cookware Set,Central,Neha Patel,12,300.81,4137.65,1057.34,Wholesale
+ORD-1491,2024-05-02,Electronics,Monitor,Central,Neha Patel,6,298.43,2358.9,358.63,Retail
+ORD-1376,2024-05-03,Home,Blanket,North,Sneha Sharma,7,138.35,1176.44,275.93,Retail
+ORD-1164,2024-05-05,Apparel,Jeans,South,Arjun Khan,3,247.78,834.74,291.78,Wholesale
+ORD-1203,2024-05-05,Electronics,Smartphone,South,Meera Mehta,6,2199.6,15297.65,3135.34,Retail
+ORD-1340,2024-05-05,Electronics,Tablet,South,Meera Iyer,7,1359.25,10948.68,1752.4,Retail
+ORD-1267,2024-05-09,Home,Cookware Set,West,Arjun Khan,6,304.73,2059.75,418.33,Retail
+ORD-1342,2024-05-09,Electronics,Laptop,West,Neha Khan,2,2837.14,6523.92,1680.85,Retail
+ORD-1525,2024-05-09,Apparel,Jeans,West,Neha Gupta,12,277.01,4006.32,1169.65,Wholesale
+ORD-1604,2024-05-09,Apparel,Jacket,North,Aisha Sharma,6,172.93,1285.58,316.33,Retail
+ORD-1091,2024-05-10,Apparel,Jacket,East,Meera Mehta,8,299.69,2602.36,810.5,Wholesale
+ORD-1200,2024-05-10,Home,Chair,South,Neha Patel,11,587.9,7371.98,1565.06,Retail
+ORD-1442,2024-05-10,Electronics,Headphones,North,Sneha Kumar,11,2856.39,40557.83,5004.51,Wholesale
+ORD-1611,2024-05-11,Home,Chair,Central,Sneha Sharma,3,321.02,1235.1,348.45,Retail
+ORD-1132,2024-05-13,Apparel,Jacket,North,Sneha Kumar,2,116.65,239.83,,Retail
+ORD-1423,2024-05-13,Grocery,Rice Bag,East,Neha Khan,13,50.22,797.88,96.86,Retail
+ORD-1437,2024-05-13,Home,Lamp,South,Neha Khan,8,707.19,6895.1,2026.9,Wholesale
+ORD-1096,2024-05-14,Grocery,Rice Bag,Central,Arjun Khan,12,25.9,328.1,59.71,Retail
+ORD-1013,2024-05-15,Apparel,T-Shirt,North,Karthik Gupta,9,65.23,614.67,206.43,Corporate
+ORD-1068,2024-05-15,Electronics,Tablet,South,Neha Gupta,4,228.42,883.36,190.11,Retail
+ORD-1201,2024-05-15,Electronics,Headphones,West,Karthik Gupta,5,2924.15,16606.72,3533.65,Retail
+ORD-1238,2024-05-15,Apparel,Jeans,Central,Neha Khan,6,67.11,430.19,152.83,Corporate
+ORD-1509,2024-05-16,Electronics,Smartphone,Central,Meera Iyer,12,310.57,4685.07,689.43,Retail
+ORD-1084,2024-05-22,Apparel,Jacket,West,Meera Mehta,2,109.9,237.46,69.52,Retail
+ORD-1228,2024-05-22,Apparel,T-Shirt,East,Neha Khan,3,225.86,765.71,236.11,Wholesale
+ORD-1278,2024-05-22,Electronics,Tablet,Central,Arjun Khan,8,1008.28,9269.76,2072.79,Retail
+ORD-1396,2024-05-22,Home,Chair,North,Rohan Khan,3,48.85,176.7,43.31,Retail
+ORD-1337,2024-05-23,Grocery,Spice Kit,East,Neha Gupta,9,58.21,625.36,35.43,Retail
+ORD-1188,2024-05-24,Home,Lamp,,Priya Sharma,9,418.68,4086.89,1269.6,Retail
+ORD-1398,2024-05-24,Apparel,T-Shirt,North,Priya Sharma,8,44.65,427.76,110.79,Retail
+ORD-1160,2024-05-26,Apparel,T-Shirt,Central,Aisha Sharma,8,242.29,1961.32,733.28,Retail
+ORD-1306,2024-05-26,Grocery,Spice Kit,East,Meera Iyer,17,39.51,771.11,75.28,Retail
+ORD-1300,2024-05-28,Electronics,Monitor,West,Neha Gupta,7,2783.22,22454.61,4503.75,Retail
+ORD-1309,2024-05-29,Grocery,Rice Bag,South,Sneha Kumar,28,22.6,691.09,68.87,Wholesale
+ORD-1476,2024-05-29,Electronics,Headphones,West,Neha Khan,7,1672.06,14579.94,2719.49,Wholesale
+ORD-1301,2024-06-07,Home,Chair,South,Meera Mehta,3,448.62,1505.03,330.48,Retail
+ORD-1365,2024-06-07,Apparel,Jacket,Central,Neha Khan,10,209.61,2455.6,629.54,Retail
+ORD-1475,2024-06-07,Grocery,Olive Oil,West,Sneha Kumar,20,53.45,1399.83,165.92,Wholesale
+ORD-1523,2024-06-07,Electronics,Tablet,Central,Aisha Sharma,12,2501.43,39910.84,9860.29,Retail
+ORD-1468,2024-06-09,Electronics,Headphones,Central,Aisha Sharma,5,402.68,2453.37,291.27,Retail
+ORD-1085,2024-06-10,Electronics,Laptop,Central,Rohan Khan,2,906.72,1987.97,327.36,Retail
+ORD-1046,2024-06-11,Electronics,Tablet,East,Arjun Khan,12,1524.92,17685.72,,Wholesale
+ORD-1211,2024-06-11,Home,Cookware Set,North,Priya Sharma,11,173.38,2212.12,668.76,Wholesale
+ORD-1445,2024-06-13,Apparel,Jacket,West,Sneha Kumar,10,125.99,1583.66,591.77,Retail
+ORD-1049,2024-06-14,Home,Blanket,North,Meera Mehta,2,718.42,1507.82,309.13,Retail
+ORD-1193,2024-06-15,Apparel,Sneakers,South,Aisha Sharma,3,32.68,110.09,40.58,Corporate
+ORD-1291,2024-06-15,Home,Blanket,North,Sneha Sharma,8,40.83,353.65,93.71,Wholesale
+ORD-1314,2024-06-16,Electronics,Monitor,East,Rohan Khan,1,983.51,1203.6,293.16,Corporate
+ORD-1352,2024-06-19,Apparel,Sneakers,North,Priya Sharma,1,276.81,339.11,115.19,Retail
+ORD-1457,2024-06-19,Apparel,T-Shirt,Central,Sneha Sharma,12,72.93,1118.92,269.81,Retail
+ORD-1209,2024-06-20,Electronics,Monitor,South,Meera Mehta,5,2952.38,16155.32,3273.23,Retail
+ORD-1545,2024-06-20,Electronics,Smartphone,West,Meera Iyer,4,1715.79,9259.59,1383.75,Wholesale
+ORD-1579,2024-06-20,Home,Cookware Set,East,Meera Iyer,3,727.77,2735.73,869.37,Wholesale
+ORD-1094,2024-06-22,Grocery,Coffee,North,Neha Gupta,5,23.26,126.58,13.98,Retail
+ORD-1178,2024-06-22,Grocery,Coffee,West,Aisha Sharma,14,8.62,139.42,21.61,Retail
+ORD-1150,2024-06-23,Electronics,Laptop,East,Aisha Sharma,2,1028.22,2199.07,,Retail
+ORD-1010,2024-06-25,Home,Cookware Set,Central,Sneha Sharma,7,493.27,3366.83,1108.96,Wholesale
+ORD-1030,2024-06-25,Home,Lamp,Central,Neha Patel,10,574.69,6124.01,1831.91,Corporate
+ORD-1615,2024-06-26,Apparel,T-Shirt,North,Meera Mehta,8,100.86,1053.59,306.08,Wholesale
+ORD-1025,2024-06-27,Home,Chair,North,Meera Mehta,10,83.45,831.01,263.51,Retail
+ORD-1497,2024-06-28,Grocery,Olive Oil,West,Sneha Kumar,23,49.42,1390.07,199.83,Corporate
+ORD-1591,2024-06-29,Home,Blanket,West,Aisha Sharma,9,121.31,1461.9,433.88,Retail
+ORD-1424,2024-06-30,Apparel,T-Shirt,North,Sneha Kumar,3,285.5,1110.32,403.86,Wholesale
+ORD-1429,2024-06-30,Grocery,Spice Kit,South,Neha Gupta,28,25.98,908.65,105.26,Retail
+ORD-1381,2024-07-01,Electronics,Tablet,North,Aisha Sharma,1,2191.11,2578.51,522.02,Corporate
+ORD-1427,2024-07-01,Apparel,T-Shirt,Central,Arjun Khan,6,133.25,914.73,318.08,Wholesale
+ORD-1018,2024-07-06,Grocery,Spice Kit,Central,Aisha Sharma,9,8.9,77.37,9.1,Retail
+ORD-1312,2024-07-08,Home,Cookware Set,North,Karthik Gupta,1,226.3,277.06,48.16,Retail
+ORD-1326,2024-07-10,Electronics,Laptop,West,Neha Gupta,9,758.48,7695.84,1993.64,Retail
+ORD-1223,2024-07-11,Electronics,Monitor,Central,Priya Sharma,1,209.73,247.23,43.04,Wholesale
+ORD-1556,2024-07-13,Apparel,Jeans,West,Priya Sharma,2,222.34,550.95,183.84,Retail
+ORD-1433,2024-07-16,Electronics,Monitor,Central,Arjun Khan,1,2439.05,3127.37,779.28,Retail
+ORD-1598,2024-07-16,Grocery,Rice Bag,North,Neha Gupta,6,27.23,225.18,11.26,Retail
+ORD-1191,2024-07-17,Electronics,Headphones,Central,Neha Khan,2,1749.02,3759.24,646.8,Wholesale
+ORD-1325,2024-07-17,Electronics,Monitor,North,Arjun Khan,4,1933.69,9189.5,1652.48,Retail
+ORD-1031,2024-07-20,Electronics,Smartphone,East,Neha Patel,5,2658.76,12646.95,1481.28,Wholesale
+ORD-1308,2024-07-20,Apparel,Sneakers,South,Karthik Gupta,3,277.66,1017.71,383.88,Retail
+ORD-1177,2024-07-21,Grocery,Olive Oil,West,Meera Mehta,9,48.56,491.57,21.73,Retail
+ORD-1600,2024-07-22,Apparel,Sneakers,East,Priya Sharma,11,172.63,2395.08,628.11,Retail
+ORD-1006,2024-07-24,Home,Chair,East,Sneha Sharma,7,164.19,1101.43,350.32,Retail
+ORD-1230,2024-07-24,Home,Chair,West,Sneha Kumar,1,652.39,731.88,237.75,Retail
+ORD-1134,2024-07-26,Home,Cookware Set,North,Priya Sharma,7,173.53,1292.39,267.29,Corporate
+ORD-1269,2024-07-27,Grocery,Coffee,West,Sneha Kumar,18,45.73,893.6,58.64,Wholesale
+ORD-1008,2024-07-28,Grocery,Olive Oil,Central,Priya Sharma,6,40.36,232.17,18.45,Corporate
+ORD-1109,2024-07-28,Grocery,Olive Oil,Central,Sneha Kumar,9,10.96,102.74,14.29,Wholesale
+ORD-1243,2024-08-01,Apparel,Jeans,South,Neha Patel,2,242.58,534.23,162.92,Wholesale
+ORD-1394,2024-08-01,Home,Chair,East,Meera Mehta,11,49.39,656.12,189.61,Retail
+ORD-1620,2024-08-02,Electronics,Smartphone,North,Neha Gupta,7,1893.12,17977.85,4386.3,Retail
+ORD-1007,2024-08-03,Electronics,Headphones,South,Neha Khan,5,1083.27,5049.49,1242.69,Retail
+ORD-1130,2024-08-04,Apparel,T-Shirt,North,Meera Iyer,5,64.07,348.57,126.98,Retail
+ORD-1026,2024-08-06,Electronics,Smartphone,Central,Aisha Sharma,11,1866.1,21495.15,3538.19,Retail
+ORD-1531,2024-08-08,Electronics,Smartphone,Central,Aisha Sharma,9,577.64,6388.21,1042.88,Corporate
+ORD-1135,2024-08-10,Electronics,Monitor,West,Neha Patel,2,252.48,560.81,107.74,Retail
+ORD-1593,2024-08-10,Apparel,Sneakers,North,Aisha Sharma,11,86.12,1272.84,456.06,Retail
+ORD-1590,2024-08-11,Electronics,Smartphone,Central,Arjun Khan,3,1540.23,5890.55,917.62,Retail
+ORD-1082,2024-08-12,Home,Lamp,East,Aisha Sharma,4,59.66,260.92,79.26,Retail
+ORD-1532,2024-08-12,Apparel,T-Shirt,North,Neha Khan,5,87.85,582.93,170.07,Retail
+ORD-1526,2024-08-13,Home,Blanket,North,Sneha Sharma,11,112.48,1538.4,441.41,Corporate
+ORD-1596,2024-08-14,Home,Blanket,South,Sneha Kumar,8,542.27,5732.01,1332.1,Wholesale
+ORD-1603,2024-08-14,Home,Blanket,South,Neha Gupta,4,332.38,1681.88,448.61,Retail
+ORD-1040,2024-08-17,Apparel,Jacket,North,Arjun Khan,2,282.99,598.43,168.63,Retail
+ORD-1034,2024-08-19,Electronics,Tablet,South,Priya Sharma,3,2672.7,8097.6,1891.07,Retail
+ORD-1537,2024-08-19,Home,Lamp,East,Meera Iyer,12,794.15,12548.61,2170.18,Retail
+ORD-1236,2024-08-21,Apparel,Sneakers,East,Meera Iyer,3,81.96,256.89,84.4,Retail
+ORD-1417,2024-08-21,Electronics,Headphones,North,Karthik Gupta,5,313.78,1922.82,232.3,Retail
+ORD-1505,2024-08-21,Electronics,Laptop,West,Sneha Kumar,6,1972.15,14014.51,3182.73,Retail
+ORD-1083,2024-08-22,Home,Blanket,West,Arjun Khan,11,397.58,4474.91,959.89,Retail
+ORD-1405,2024-08-22,Apparel,Sneakers,Central,Meera Iyer,1,168.5,205.29,63.49,Wholesale
+ORD-1115,2024-08-23,Electronics,Smartphone,South,Karthik Gupta,2,1780.82,3898.21,735.49,Wholesale
+ORD-1562,2024-08-25,Apparel,Sneakers,West,Priya Sharma,10,246.09,3352.99,932.33,Retail
+ORD-1335,2024-08-26,Apparel,Jeans,West,Neha Patel,10,269.09,3270.33,901.69,Wholesale
+ORD-1599,2024-08-27,Grocery,Coffee,East,Neha Gupta,11,11.03,167.57,13.01,Retail
+ORD-1592,2024-08-28,Home,Blanket,West,Aisha Sharma,8,456.44,4723.27,1060.44,Wholesale
+ORD-1315,2024-08-29,Electronics,Tablet,North,Priya Sharma,3,467.62,1656.61,270.19,Wholesale
+ORD-1078,2024-08-31,Electronics,Monitor,East,Sneha Sharma,3,1745.58,5031.5,865.82,Retail
+ORD-1050,2024-09-01,Home,Cookware Set,West,Aisha Sharma,8,386.91,3204.1,1051.15,Wholesale
+ORD-1565,2024-09-01,Grocery,Spice Kit,West,Neha Gupta,11,13.87,201.04,30.29,Retail
+ORD-1274,2024-09-02,Electronics,Smartphone,Central,Priya Sharma,12,712.52,9262.38,1501.93,Retail
+ORD-1189,2024-09-03,Grocery,Coffee,East,Meera Mehta,13,16.83,224.26,19.07,Retail
+ORD-1282,2024-09-03,Home,Chair,East,Neha Gupta,1,658.28,758.41,193.52,Retail
+ORD-1463,2024-09-03,Home,Lamp,South,Neha Khan,7,590.62,5212.23,1320.58,Retail
+ORD-1464,2024-09-05,Electronics,Tablet,Central,Neha Gupta,9,2581.59,28055.35,2956.4,Retail
+ORD-1055,2024-09-09,Electronics,Smartphone,West,Sneha Kumar,7,1291.96,9230.53,2008.02,Retail
+ORD-1002,2024-09-10,Home,Cookware Set,North,Neha Gupta,7,117.68,769.08,235.03,Retail
+ORD-1182,2024-09-11,Home,Cookware Set,Central,Sneha Sharma,10,489.77,5076.33,1398.01,Wholesale
+ORD-1131,2024-09-13,Home,Blanket,West,Neha Patel,5,552.22,2898.56,689.4,Retail
+ORD-1120,2024-09-14,Electronics,Smartphone,North,Meera Iyer,8,2194.72,17424.71,1967.71,Retail
+ORD-1296,2024-09-14,Electronics,Headphones,North,Neha Khan,4,2004.94,9282.27,1819.34,Corporate
+ORD-1174,2024-09-18,Grocery,Olive Oil,West,Sneha Kumar,26,11.48,312.62,34.83,Retail
+ORD-1548,2024-09-19,Electronics,Smartphone,Central,Sneha Kumar,10,2334.85,30566.05,6018.36,Retail
+ORD-1249,2024-09-20,Electronics,Tablet,West,Karthik Gupta,4,473.52,2222.59,343.38,Retail
+ORD-1270,2024-09-20,Home,Chair,West,Aisha Sharma,11,181.65,2247.37,392.55,Retail
+ORD-1441,2024-09-20,Apparel,Jeans,Central,Meera Iyer,11,160.61,2097.86,827.06,Retail
+ORD-1142,2024-09-21,Apparel,Sneakers,West,Aisha Sharma,11,100.38,1231.13,463.95,Retail
+ORD-1256,2024-09-23,Home,Chair,West,Arjun Khan,4,314.45,1459.02,363.78,Retail
+ORD-1551,2024-09-23,Electronics,Monitor,East,Rohan Khan,3,772.77,3161.38,814.69,Corporate
+ORD-1003,2024-09-25,Electronics,Headphones,Central,Sneha Kumar,2,2782.43,5528.37,1286.48,Wholesale
+ORD-1099,2024-09-26,Home,Chair,West,Aisha Sharma,3,176.84,521.06,161.18,Retail
+ORD-1127,2024-09-28,Electronics,Tablet,Central,Sneha Sharma,7,833.25,6436.94,1647.39,Wholesale
+ORD-1498,2024-09-29,Electronics,Monitor,South,Karthik Gupta,11,1010.87,13944.29,2404.59,Retail
+ORD-1181,2024-10-02,Home,Cookware Set,Central,Meera Mehta,11,230.46,2917.5,624.09,Retail
+ORD-1418,2024-10-02,Grocery,Olive Oil,West,Aisha Sharma,12,7.2,106.5,17.44,Retail
+ORD-1570,2024-10-02,Electronics,Laptop,South,Aisha Sharma,4,1013.37,4928.33,511.75,Corporate
+ORD-1438,2024-10-03,Home,Lamp,North,Sneha Sharma,3,692.62,2683.73,540.58,Wholesale
+ORD-1139,2024-10-05,Electronics,Monitor,West,Aisha Sharma,11,1886.72,20808.66,5248.08,Wholesale
+ORD-1481,2024-10-07,Home,Cookware Set,West,Neha Patel,1,399.47,478.8,119.67,Retail
+ORD-1017,2024-10-08,Electronics,Laptop,South,Arjun Khan,4,1847.26,7433.71,751.92,Corporate
+ORD-1485,2024-10-08,Home,Chair,South,Neha Khan,2,379.67,937.45,202.34,Wholesale
+ORD-1492,2024-10-08,Electronics,Tablet,West,Meera Mehta,9,2855.76,30958.07,6055.82,Wholesale
+ORD-1569,2024-10-09,Apparel,Sneakers,West,Meera Iyer,3,194.51,770.55,246.13,Corporate
+ORD-1520,2024-10-10,Apparel,Sneakers,East,Aisha Sharma,6,108.24,864.83,264.62,Retail
+ORD-1399,2024-10-14,Apparel,Jacket,Central,Meera Mehta,2,20.05,50.24,19.8,Retail
+ORD-1547,2024-10-14,Home,Cookware Set,South,Sneha Kumar,7,708.9,6784.0,1482.55,Retail
+ORD-1176,2024-10-15,Apparel,Jeans,East,Meera Mehta,3,269.57,900.07,349.56,Retail
+ORD-1240,2024-10-15,Home,Blanket,West,Sneha Sharma,9,46.95,469.77,84.4,Retail
+ORD-1214,2024-10-16,Apparel,Jacket,East,Aisha Sharma,12,160.71,2204.52,772.57,Retail
+ORD-1272,2024-10-16,Electronics,Headphones,Central,Priya Sharma,5,1481.14,8602.42,1533.96,Wholesale
+ORD-1366,2024-10-17,Electronics,Headphones,East,Neha Patel,8,2116.36,18959.0,4894.03,Wholesale
+ORD-1571,2024-10-17,Apparel,Jeans,East,Neha Patel,9,113.46,1383.22,378.97,Wholesale
+ORD-1039,2024-10-18,Electronics,Tablet,West,Neha Khan,2,1119.13,2391.99,346.03,Corporate
+ORD-1114,2024-10-19,Grocery,Rice Bag,North,Karthik Gupta,28,57.2,1668.9,243.73,Retail
+ORD-1113,2024-10-22,Grocery,Olive Oil,North,Priya Sharma,5,52.05,289.98,28.64,Retail
+ORD-1138,2024-10-22,Electronics,Smartphone,South,Arjun Khan,6,1627.87,10165.22,2575.01,Retail
+ORD-1363,2024-10-24,Electronics,Smartphone,Central,Sneha Sharma,11,2384.85,29108.93,7156.21,Retail
+ORD-1413,2024-10-24,Apparel,Sneakers,South,Meera Mehta,11,192.51,2652.64,1003.69,Wholesale
+ORD-1415,2024-10-25,Electronics,Headphones,Central,Meera Mehta,8,1937.57,19659.67,4833.09,Wholesale
+ORD-1430,2024-10-25,Home,Cookware Set,North,Meera Mehta,11,454.75,5833.78,1623.93,Corporate
+ORD-1539,2024-10-26,Grocery,Coffee,South,Priya Sharma,29,41.31,1458.87,126.63,Retail
+ORD-1157,2024-10-27,Apparel,Jacket,South,Meera Iyer,4,42.85,172.32,67.02,Retail
+ORD-1059,2024-10-29,Apparel,T-Shirt,North,Sneha Kumar,6,299.97,1765.1,443.0,Retail
+ORD-1093,2024-10-29,Apparel,Jeans,West,Sneha Sharma,7,275.76,1970.94,682.32,Retail
+ORD-1458,2024-10-29,Electronics,Tablet,East,Neha Patel,7,2452.0,20884.01,2605.58,Corporate
+ORD-1045,2024-11-01,Home,Cookware Set,West,Rohan Khan,4,270.94,1084.45,284.99,Retail
+ORD-1196,2024-11-02,Grocery,Spice Kit,North,Aisha Sharma,22,52.97,1195.03,138.55,Retail
+ORD-1303,2024-11-04,Apparel,Jeans,North,Sneha Sharma,10,146.94,1595.01,552.79,Wholesale
+ORD-1519,2024-11-04,Grocery,Spice Kit,Central,Aisha Sharma,7,14.17,127.11,15.35,Retail
+ORD-1383,2024-11-08,Home,Lamp,Central,Neha Patel,11,196.18,2628.9,573.57,Wholesale
+ORD-1450,2024-11-08,Apparel,Jacket,North,Sneha Kumar,11,291.39,3706.49,1316.28,Retail
+ORD-1395,2024-11-10,Home,Blanket,South,Meera Mehta,11,112.38,1533.25,378.88,Corporate
+ORD-1123,2024-11-12,Home,Cookware Set,East,Meera Iyer,12,343.03,4103.99,977.91,Wholesale
+ORD-1410,2024-11-14,Home,Blanket,Central,Neha Patel,9,618.19,6729.15,1758.34,Corporate
+ORD-1042,2024-11-17,Apparel,Jeans,East,Priya Sharma,9,165.58,1539.67,601.15,Retail
+ORD-1111,2024-11-17,Electronics,Tablet,West,Aisha Sharma,9,857.44,7688.37,1326.88,Wholesale
+ORD-1338,2024-11-17,Electronics,Headphones,West,Sneha Sharma,11,1094.65,14838.02,1694.44,Retail
+ORD-1411,2024-11-17,Apparel,T-Shirt,South,Neha Patel,2,23.58,53.63,14.12,Wholesale
+ORD-1232,2024-11-18,Home,Chair,West,Sneha Kumar,4,703.95,3262.33,861.3,Corporate
+ORD-1386,2024-11-18,Grocery,Rice Bag,North,Aisha Sharma,17,42.85,854.09,34.54,Wholesale
+ORD-1108,2024-11-19,Apparel,Jacket,Central,Priya Sharma,2,94.05,195.38,67.92,Wholesale
+ORD-1573,2024-11-19,Grocery,Coffee,West,Sneha Sharma,8,50.76,517.33,48.67,Wholesale
+ORD-1585,2024-11-22,Home,Lamp,North,Priya Sharma,8,297.44,2931.81,512.01,Retail
+ORD-1107,2024-11-23,Home,Blanket,Central,Karthik Gupta,2,395.93,787.81,255.75,Retail
+ORD-1362,2024-11-24,Electronics,Smartphone,East,Neha Khan,4,1802.32,8952.93,1822.64,Retail
+ORD-1388,2024-11-24,Electronics,Headphones,West,Neha Gupta,1,2476.9,3111.5,490.48,Retail
+ORD-1146,2024-11-25,Electronics,Monitor,East,Neha Patel,6,1966.48,11857.61,1365.06,Wholesale
+ORD-1175,2024-11-29,Grocery,Olive Oil,East,Neha Gupta,30,29.86,996.69,198.9,Retail
+ORD-1005,2024-11-30,Apparel,T-Shirt,Central,Neha Khan,4,123.65,499.53,175.98,Retail
+ORD-1416,2024-11-30,Electronics,Laptop,South,Meera Iyer,4,2229.76,10550.45,1354.55,Wholesale

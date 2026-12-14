@@ -1,0 +1,504 @@
+StudentID,Gender,Course,StudyHoursPerDay,AttendancePct,MathScore,ScienceScore,EnglishScore,AverageScore,Grade
+STU-3001,Male,Arts,0.2,60.2,99,98,35.3,98.5,A
+STU-3002,Female,Commerce,0.2,76.5,99,98,92.7,98.5,A
+STU-3003,Female,Science,5.5,84.0,56.5,74.0,64.4,65.0,C
+STU-3004,Female,Commerce,7.6,70.6,68.1,74.7,76.9,73.2,B
+STU-3005,Female,Commerce,2.1,87.9,49.8,45.8,51.4,49.0,D
+STU-3006,Female,Commerce,6.0,75.7,54.0,63.8,64.7,60.8,C
+STU-3007,Female,Arts,8.5,68.6,83.7,93.0,92.9,89.9,A
+STU-3008,Male,Computer Science,7.7,89.9,76.5,84.6,84.5,81.9,B
+STU-3009,Male,Engineering,7.2,65.4,77.3,81.5,82.6,80.5,B
+STU-3010,Male,Commerce,11.2,84.4,100,100,100,100.0,A
+STU-3011,Male,Computer Science,7.9,96.3,94.0,100,100,98.0,A
+STU-3012,Male,Engineering,3.8,79.7,59.6,68.9,63.6,64.0,C
+STU-3013,Female,Science,7.2,74.5,86.5,90.2,93.3,90.0,A
+STU-3014,Male,Computer Science,6.2,100,75.8,73.0,68.8,72.5,B
+STU-3015,Male,Computer Science,6.4,100,82.5,81.2,86.6,83.4,B
+STU-3016,Female,Engineering,4.4,77.8,54.1,57.2,54.8,55.4,C
+STU-3017,Male,Computer Science,6.3,72.7,94.7,84.8,80.0,86.5,A
+STU-3018,Female,Computer Science,9.4,58.8,90.2,99.2,99.3,96.2,A
+STU-3019,Female,Science,7.3,89.6,81.5,86.1,88.6,85.4,A
+STU-3020,Male,Arts,4.5,92.5,60.6,69.6,63.1,64.4,C
+STU-3021,Female,Engineering,3.3,88.3,50.0,56.5,48.9,51.8,D
+STU-3022,Male,Science,2.5,74.0,44.3,55.1,54.5,51.3,D
+STU-3023,Male,Science,0.5,72.1,40.8,39.0,51.5,43.8,D
+STU-3024,Male,Computer Science,1.5,87.1,29.3,33.0,36.7,33.0,F
+STU-3025,Female,Science,5.5,76.5,67.4,72.2,64.3,68.0,C
+STU-3026,Male,Science,6.5,83.7,69.0,72.4,72.2,71.2,B
+STU-3027,Female,Commerce,6.5,88.4,93.5,88.4,99.0,93.6,A
+STU-3028,Male,Science,5.5,65.0,71.9,65.4,76.4,71.2,B
+STU-3029,Female,Arts,6.1,84.5,65.2,74.8,75.1,71.7,B
+STU-3030,Male,Arts,3.6,61.7,41.3,52.6,43.5,45.8,D
+STU-3031,Female,Engineering,7.1,78.3,89.9,98.1,86.7,91.6,A
+STU-3032,Female,Arts,7.6,85.8,82.1,95.8,95.1,91.0,A
+STU-3033,Male,Science,4.3,96.5,66.7,74.8,64.6,68.7,C
+STU-3034,Male,Computer Science,6.2,84.8,60.5,73.3,69.0,67.6,C
+STU-3035,Male,Science,5.6,83.6,75.2,83.4,90.0,82.9,B
+STU-3036,Male,Science,8.0,89.3,100,100,100,100.0,A
+STU-3037,Female,Commerce,7.6,82.6,88.9,89.8,93.8,90.8,A
+STU-3038,Male,Computer Science,5.2,77.2,64.4,70.2,67.3,67.3,C
+STU-3039,Female,Computer Science,3.7,76.4,43.3,50.7,53.1,49.0,D
+STU-3040,Male,Engineering,6.2,78.8,63.0,78.7,68.3,70.0,B
+STU-3041,Female,Science,2.0,80.2,31.5,39.1,50.2,40.3,D
+STU-3042,Male,Engineering,2.7,98.7,49.0,48.3,41.6,46.3,D
+STU-3043,Female,Engineering,1.2,64.8,15.4,25.6,24.4,21.8,F
+STU-3044,Female,Commerce,8.1,67.5,88.7,92.3,95.1,92.0,A
+STU-3045,Female,Science,8.1,88.0,89.4,89.5,84.4,87.8,A
+STU-3046,Female,Science,5.7,70.2,80.7,94.8,87.1,87.5,A
+STU-3047,Female,Science,2.0,94.6,54.7,52.6,65.2,57.5,C
+STU-3048,Male,Commerce,7.5,87.7,75.2,76.5,74.0,75.2,B
+STU-3049,Male,Commerce,4.6,68.6,68.1,64.5,72.7,68.4,C
+STU-3050,Female,Computer Science,3.6,89.9,71.5,64.7,62.1,66.1,C
+STU-3051,Female,Computer Science,8.6,91.2,100,100,100,100.0,A
+STU-3052,Male,Engineering,2.5,100,46.7,45.0,,46.8,D
+STU-3053,Female,Computer Science,6.9,92.3,75.5,88.5,82.2,82.1,B
+STU-3054,Female,Science,7.4,77.9,78.5,88.6,81.5,82.9,B
+STU-3055,Female,Arts,5.5,88.8,80.1,88.9,84.0,84.3,B
+STU-3056,Female,Science,2.3,79.5,60.6,63.2,59.1,61.0,C
+STU-3057,Female,Science,6.5,90.8,75.9,75.0,72.4,74.4,B
+STU-3058,Male,Science,7.9,74.5,84.0,95.4,89.7,89.7,A
+STU-3059,Female,Commerce,3.4,64.4,45.5,57.7,55.9,53.0,D
+STU-3060,Female,Commerce,3.6,82.0,56.0,65.6,73.2,64.9,C
+STU-3061,Male,Engineering,3.4,70.3,54.8,58.4,54.2,55.8,C
+STU-3062,Female,Computer Science,4.0,89.1,78.2,84.3,83.7,82.1,B
+STU-3063,Female,Arts,4.9,90.9,69.3,56.0,73.8,66.4,C
+STU-3064,Female,Arts,3.0,98.6,48.9,40.0,54.6,47.8,D
+STU-3065,Female,Science,3.5,92.0,70.1,67.0,74.7,70.6,B
+STU-3066,Male,Computer Science,4.0,57.2,59.9,72.3,68.1,66.8,C
+STU-3067,Female,Engineering,3.8,74.4,48.9,53.7,49.7,50.8,D
+STU-3068,Female,Computer Science,5.0,80.6,72.2,71.0,74.5,72.6,B
+STU-3069,Female,Computer Science,6.3,93.7,100,99.8,91.7,97.2,A
+STU-3070,Female,Commerce,9.1,74.9,87.6,88.5,86.2,87.4,A
+STU-3071,Female,Science,10.3,82.6,100,100,96.4,98.8,A
+STU-3072,Female,Computer Science,6.9,94.6,77.9,72.8,81.5,77.4,B
+STU-3073,Female,Engineering,6.4,68.3,87.4,88.3,83.8,86.5,A
+STU-3074,Female,Science,6.4,88.7,75.6,86.0,84.6,82.1,B
+STU-3075,Male,Computer Science,6.2,76.5,76.2,78.0,76.4,76.9,B
+STU-3076,Female,Science,3.5,72.7,66.0,78.2,70.5,71.6,B
+STU-3077,Female,Science,6.7,96.7,86.4,90.5,78.4,85.1,A
+STU-3078,Male,Computer Science,4.5,74.6,71.0,72.5,,71.4,B
+STU-3079,Female,Science,2.6,85.8,62.0,64.2,60.1,62.1,C
+STU-3080,Male,Commerce,6.8,78.1,94.9,87.7,94.7,92.4,A
+STU-3081,Male,Commerce,4.7,72.1,69.6,63.7,58.6,64.0,C
+STU-3082,Male,Commerce,3.8,68.9,59.5,62.0,,63.0,C
+STU-3083,Male,Commerce,3.8,80.9,73.1,65.5,69.1,69.2,C
+STU-3084,Male,Science,6.2,78.0,81.5,81.7,,83.4,B
+STU-3085,Female,Arts,5.3,89.3,85.8,81.3,79.0,82.0,B
+STU-3086,Female,Arts,3.3,81.1,62.9,58.9,52.3,58.0,C
+STU-3087,Female,Arts,8.6,93.8,88.4,95.2,99.7,94.4,A
+STU-3088,Female,Science,2.3,90.4,51.5,56.7,56.6,54.9,D
+STU-3089,Female,Science,8.8,69.8,79.8,83.3,77.6,80.2,B
+STU-3090,Female,Arts,1.9,68.3,53.8,56.7,,56.5,C
+STU-3091,Male,Computer Science,6.0,72.0,86.0,79.7,91.0,85.6,A
+STU-3092,Male,Arts,5.4,83.5,73.1,74.2,59.9,69.1,C
+STU-3093,Male,Engineering,5.2,89.4,79.8,74.0,63.7,72.5,B
+STU-3094,Female,Arts,7.3,74.8,78.0,83.9,87.4,83.1,B
+STU-3095,Male,Engineering,7.2,84.6,92.6,86.5,86.9,88.7,A
+STU-3096,Male,Arts,5.9,82.3,70.3,85.3,78.9,78.2,B
+STU-3097,Female,Science,8.1,85.1,81.9,91.3,85.3,86.2,A
+STU-3098,Female,Science,4.9,100,68.3,64.9,72.9,68.7,C
+STU-3099,Male,Computer Science,4.7,70.6,65.2,82.4,81.2,76.3,B
+STU-3100,Male,Commerce,6.2,100,100,100,90.0,96.7,A
+STU-3101,Male,Science,8.5,91.3,88.9,100.0,99.3,96.1,A
+STU-3102,Female,Science,6.0,79.8,81.9,83.0,90.3,85.1,A
+STU-3103,Female,Arts,3.9,58.3,53.7,56.8,59.6,56.7,C
+STU-3104,Female,Commerce,4.2,70.4,68.3,61.5,64.8,64.9,C
+STU-3105,Male,Computer Science,8.6,92.2,87.2,96.7,90.5,91.5,A
+STU-3106,Female,Computer Science,7.8,87.8,97.2,88.2,93.0,92.8,A
+STU-3107,Female,Commerce,3.3,99.0,56.3,60.6,75.4,64.1,C
+STU-3108,Male,Arts,6.1,77.8,94.0,84.8,91.5,90.1,A
+STU-3109,Male,Arts,6.2,90.2,84.8,89.1,77.9,83.9,B
+STU-3110,Female,Science,8.1,69.2,97.5,90.4,90.1,92.7,A
+STU-3111,Female,Computer Science,5.0,100,81.5,85.3,85.6,84.1,B
+STU-3112,Male,Arts,3.5,85.8,68.6,73.0,67.7,69.8,C
+STU-3113,Male,Computer Science,6.3,89.9,68.3,76.3,75.0,73.2,B
+STU-3114,Male,Engineering,5.6,85.6,79.8,84.0,81.8,81.9,B
+STU-3115,Female,Commerce,4.8,71.4,64.4,68.6,57.3,63.4,C
+STU-3116,Male,Engineering,6.2,88.5,64.7,73.5,73.0,70.4,B
+STU-3117,Male,Commerce,8.1,73.6,76.2,87.8,85.1,83.0,B
+STU-3118,Male,Science,7.3,100,88.0,85.9,90.1,88.0,A
+STU-3119,Male,Arts,6.5,77.4,77.0,77.3,84.2,79.5,B
+STU-3120,Male,Engineering,7.2,73.1,82.7,83.7,80.7,82.4,B
+STU-3121,Female,Science,1.8,81.6,47.5,54.3,47.5,49.8,D
+STU-3122,Female,Engineering,7.2,81.5,76.5,83.7,78.5,79.6,B
+STU-3123,Male,Commerce,6.2,60.6,76.6,89.2,87.4,84.4,B
+STU-3124,Female,Science,9.8,79.1,94.0,95.6,98.4,96.0,A
+STU-3125,Female,Engineering,5.8,86.6,78.6,87.1,85.4,83.7,B
+STU-3126,Female,Science,7.7,100,89.1,78.3,81.1,82.8,B
+STU-3127,Female,Science,6.6,95.5,68.5,86.9,85.8,80.4,B
+STU-3128,Female,Engineering,5.7,82.9,76.0,77.6,73.7,75.8,B
+STU-3129,Male,Science,4.3,79.7,62.0,63.3,69.1,64.8,C
+STU-3130,Male,Science,6.0,77.0,73.8,71.1,83.3,76.1,B
+STU-3131,Male,Science,8.4,99.2,89.4,100,95.5,95.0,A
+STU-3132,Female,Commerce,7.7,96.0,78.8,76.8,77.4,77.7,B
+STU-3133,Female,Engineering,6.7,67.5,67.0,67.1,65.2,66.4,C
+STU-3134,Male,Science,4.4,95.2,61.2,61.5,63.6,62.1,C
+STU-3135,Male,Arts,7.3,92.5,86.4,80.9,83.5,83.6,B
+STU-3136,Female,Arts,6.3,61.6,84.1,81.6,77.0,80.9,B
+STU-3137,Female,Computer Science,4.0,91.8,70.9,76.3,73.7,73.6,B
+STU-3138,Female,Computer Science,5.6,66.8,72.0,68.9,70.3,70.4,B
+STU-3139,Female,Computer Science,5.6,71.0,70.6,76.9,62.7,70.1,B
+STU-3140,Female,Science,7.0,86.4,85.5,81.0,82.5,83.0,B
+STU-3141,Male,Engineering,6.2,77.8,65.6,70.0,63.0,66.2,C
+STU-3142,Female,Computer Science,5.3,69.2,77.9,76.0,69.1,74.3,B
+STU-3143,Male,Commerce,6.6,67.6,79.1,86.2,87.7,84.3,B
+STU-3144,Female,Arts,6.2,94.0,77.8,87.9,85.4,83.7,B
+STU-3145,Male,Arts,9.6,79.8,96.8,100,97.3,98.0,A
+STU-3146,Male,Arts,5.8,83.8,88.1,85.1,89.7,87.6,A
+STU-3147,Female,Computer Science,3.7,83.1,72.8,69.2,73.8,71.9,B
+STU-3148,Female,Computer Science,1.6,86.5,55.6,58.9,57.7,57.4,C
+STU-3149,Female,Arts,2.7,63.6,49.1,63.8,,52.6,D
+STU-3150,Female,Engineering,4.5,100,68.3,59.0,62.6,63.3,C
+STU-3151,Male,Science,8.5,88.2,91.7,84.1,94.0,89.9,A
+STU-3152,Female,Engineering,6.2,66.3,75.2,82.2,73.2,76.9,B
+STU-3153,Female,Engineering,3.9,69.9,67.2,71.4,72.6,70.4,B
+STU-3154,Male,Commerce,7.5,79.2,75.5,91.3,83.6,83.5,B
+STU-3155,Male,Computer Science,6.4,85.0,83.4,89.6,73.6,82.2,B
+STU-3156,Female,Computer Science,6.6,78.0,82.3,88.9,,87.2,A
+STU-3157,Male,Science,9.1,86.3,90.8,91.2,90.1,90.7,A
+STU-3158,Female,Arts,7.4,89.5,97.4,92.0,92.9,94.1,A
+STU-3159,Male,Engineering,4.8,74.9,60.9,60.6,66.7,62.7,C
+STU-3160,Female,Engineering,11.0,86.2,100,100,100,100.0,A
+STU-3161,Female,Commerce,4.7,80.8,79.0,80.6,69.8,76.5,B
+STU-3162,Male,Computer Science,6.9,69.6,73.0,70.6,69.9,71.2,B
+STU-3163,Male,Computer Science,2.6,87.8,57.1,68.9,68.0,64.7,C
+STU-3164,Female,Arts,4.8,82.0,66.2,71.3,64.7,67.4,C
+STU-3165,Female,Arts,5.3,78.0,73.5,91.8,88.0,84.4,B
+STU-3166,Male,Computer Science,3.5,72.6,61.2,81.7,61.8,68.2,C
+STU-3167,Female,Computer Science,4.6,89.3,69.3,69.0,68.8,69.0,C
+STU-3168,Male,Science,5.6,86.3,84.5,88.5,81.9,85.0,A
+STU-3169,Male,Science,10.8,78.8,92.7,100,100,97.6,A
+STU-3170,Male,Computer Science,5.3,76.9,65.2,64.7,71.7,67.2,C
+STU-3171,Male,Engineering,6.0,80.9,72.8,75.3,75.0,74.4,B
+STU-3172,Male,Arts,3.3,83.2,58.0,57.3,52.2,55.8,C
+STU-3173,Male,Commerce,7.7,92.3,90.5,89.9,100,93.5,A
+STU-3174,Male,Computer Science,5.8,82.9,68.6,69.5,,66.2,C
+STU-3175,Female,Science,6.7,76.0,81.5,80.1,84.4,82.0,B
+STU-3176,Male,Computer Science,1.8,68.1,50.5,47.6,56.9,51.7,D
+STU-3177,Male,Arts,5.5,95.8,63.6,59.4,74.0,65.7,C
+STU-3178,Female,Science,4.3,56.5,57.2,60.8,58.3,58.8,C
+STU-3179,Female,Computer Science,4.7,69.7,82.8,80.3,74.6,79.2,B
+STU-3180,Female,Commerce,5.8,87.7,79.6,83.0,78.7,80.4,B
+STU-3181,Male,Science,7.1,83.8,74.5,75.4,73.1,74.3,B
+STU-3182,Female,Computer Science,5.1,92.7,71.2,74.8,81.8,75.9,B
+STU-3183,Male,Science,6.9,73.8,85.0,89.2,90.9,88.4,A
+STU-3184,Female,Engineering,9.2,85.6,100,100,100,100.0,A
+STU-3185,Male,Computer Science,5.6,84.5,65.0,80.7,67.3,71.0,B
+STU-3186,Female,Engineering,0.5,73.1,43.2,54.1,46.6,48.0,D
+STU-3187,Male,Commerce,4.8,63.5,76.1,51.1,68.7,65.3,C
+STU-3188,Female,Science,7.0,77.1,74.7,90.0,80.3,81.7,B
+STU-3189,Male,Computer Science,4.9,80.7,71.4,70.4,76.7,72.8,B
+STU-3190,Male,Arts,4.4,97.2,66.8,77.3,77.5,73.9,B
+STU-3191,Male,Science,7.5,84.4,74.4,76.8,84.9,78.7,B
+STU-3192,Female,Arts,7.7,73.6,90.1,94.2,100,94.8,A
+STU-3193,Male,Commerce,7.7,93.1,99.3,99.1,96.5,98.3,A
+STU-3194,Female,Science,3.8,62.0,55.6,59.0,56.6,57.1,C
+STU-3195,Male,Computer Science,9.7,84.1,98.7,100,100,99.6,A
+STU-3196,Female,Computer Science,4.4,81.8,71.2,64.1,67.6,67.6,C
+STU-3197,Female,Science,2.7,64.5,59.1,59.7,53.2,57.3,C
+STU-3198,Male,Computer Science,0.5,87.4,37.2,53.3,44.4,45.0,D
+STU-3199,Female,Commerce,2.4,69.4,38.0,35.0,40.3,37.8,F
+STU-3200,Male,Commerce,3.4,92.0,56.5,62.4,53.6,57.5,C
+STU-3201,Male,Engineering,0.5,66.6,24.8,31.2,32.1,29.4,F
+STU-3202,Male,Science,2.9,84.3,52.8,56.5,49.8,53.0,D
+STU-3203,Male,Arts,5.7,100,76.0,74.7,71.3,74.0,B
+STU-3204,Female,Engineering,5.0,59.5,64.4,52.8,62.5,59.9,C
+STU-3205,Male,Arts,6.0,100,89.6,94.6,81.3,88.5,A
+STU-3206,Female,Arts,4.0,67.5,45.0,52.2,54.6,50.6,D
+STU-3207,Female,Computer Science,4.3,81.8,50.7,54.3,55.3,53.4,D
+STU-3208,Male,Arts,6.6,91.9,74.1,82.7,84.4,80.4,B
+STU-3209,Female,Science,6.8,83.0,90.7,86.2,89.1,88.7,A
+STU-3210,Female,Engineering,7.9,94.2,93.8,87.8,99.6,93.7,A
+STU-3211,Female,Arts,4.7,78.7,64.3,80.0,62.4,68.9,C
+STU-3212,Male,Commerce,5.4,70.3,62.3,72.2,64.1,66.2,C
+STU-3213,Female,Computer Science,7.8,73.0,83.2,77.1,,81.3,B
+STU-3214,Female,Science,5.8,94.7,86.3,81.6,85.5,84.5,B
+STU-3215,Male,Arts,4.6,90.6,72.4,76.1,64.4,71.0,B
+STU-3216,Female,Arts,2.6,80.3,50.1,54.0,56.0,53.4,D
+STU-3217,Male,Science,1.3,90.6,54.9,55.4,45.4,51.9,D
+STU-3218,Male,Computer Science,6.4,87.8,78.0,98.7,88.9,88.5,A
+STU-3219,Female,Engineering,1.4,83.5,46.2,51.2,43.5,47.0,D
+STU-3220,Female,Arts,7.2,90.6,90.1,99.2,94.8,94.7,A
+STU-3221,Male,Commerce,5.1,100,84.0,90.8,89.5,88.1,A
+STU-3222,Male,Science,5.2,72.3,62.9,61.9,60.6,61.8,C
+STU-3223,Male,Computer Science,6.0,80.1,88.5,83.6,85.4,85.8,A
+STU-3224,Female,Commerce,5.6,96.6,76.4,83.8,86.2,82.1,B
+STU-3225,Male,Computer Science,5.3,73.1,83.6,86.4,73.0,81.0,B
+STU-3226,Female,Engineering,3.2,87.1,45.4,60.9,54.3,53.5,D
+STU-3227,Female,Arts,5.7,92.1,55.9,68.1,53.6,59.2,C
+STU-3228,Female,Arts,2.4,83.0,42.4,48.1,51.4,47.3,D
+STU-3229,Male,Science,7.4,80.1,79.8,80.6,84.8,81.7,B
+STU-3230,Female,Commerce,4.4,65.8,58.0,68.7,60.3,62.3,C
+STU-3231,Female,Science,7.2,83.6,95.6,83.7,91.5,90.3,A
+STU-3232,Female,Commerce,4.5,71.9,62.0,69.8,70.6,67.5,C
+STU-3233,Male,Computer Science,3.3,99.2,63.9,59.4,59.8,61.0,C
+STU-3234,Female,Computer Science,8.4,77.1,90.8,95.7,87.8,91.4,A
+STU-3235,Male,Science,5.9,72.3,72.6,70.3,68.4,70.4,B
+STU-3236,Male,Science,0.5,74.9,39.4,45.8,41.6,42.3,D
+STU-3237,Male,Engineering,4.7,88.7,55.0,70.8,69.0,64.9,C
+STU-3238,Male,Computer Science,3.5,89.6,68.0,68.6,75.0,70.5,B
+STU-3239,Female,Computer Science,5.3,87.6,67.1,82.8,82.2,77.4,B
+STU-3240,Male,Computer Science,7.8,88.0,76.5,95.5,87.4,86.5,A
+STU-3241,Male,Science,5.2,62.6,76.6,71.5,76.3,74.8,B
+STU-3242,Male,Commerce,5.3,89.3,78.7,70.3,74.2,74.4,B
+STU-3243,Male,Arts,8.3,79.1,75.0,73.2,75.1,74.4,B
+STU-3244,Male,Arts,4.7,55.2,55.5,60.1,67.3,61.0,C
+STU-3245,Male,Computer Science,5.8,70.1,69.0,70.6,73.2,70.9,B
+STU-3246,Female,Engineering,4.1,79.2,69.5,79.2,76.4,75.0,B
+STU-3247,Female,Commerce,5.0,68.0,76.4,70.9,74.3,73.9,B
+STU-3248,Female,Engineering,8.8,85.8,76.0,84.5,87.3,82.6,B
+STU-3249,Male,Computer Science,0.5,82.0,47.5,38.6,44.6,43.6,D
+STU-3250,Male,Arts,4.7,84.0,69.1,68.9,70.2,69.4,C
+STU-3251,Male,Engineering,6.2,78.1,78.2,80.8,79.7,79.6,B
+STU-3252,Female,Engineering,5.2,82.7,98.8,88.7,79.5,89.0,A
+STU-3253,Female,Engineering,3.5,100,58.0,60.3,68.6,62.3,C
+STU-3254,Male,Commerce,3.5,74.4,64.4,62.7,45.3,57.5,C
+STU-3255,Male,Science,1.4,78.8,53.8,57.6,57.0,56.1,C
+STU-3256,Male,Computer Science,5.1,75.0,78.0,83.8,80.9,80.9,B
+STU-3257,Female,Engineering,3.8,93.4,72.2,71.9,65.5,69.9,C
+STU-3258,Male,Computer Science,5.2,71.6,58.7,66.6,69.6,65.0,C
+STU-3259,Female,Science,4.6,79.2,70.2,67.7,68.1,68.7,C
+STU-3260,Female,Commerce,1.7,72.1,24.5,34.9,27.6,29.0,F
+STU-3261,Male,Arts,7.4,98.7,90.0,94.0,89.4,91.1,A
+STU-3262,Female,Science,6.9,75.1,80.5,79.2,83.1,80.9,B
+STU-3263,Female,Science,4.3,99.6,73.4,72.6,62.7,69.6,C
+STU-3264,Female,Commerce,6.5,73.8,88.6,89.1,90.3,89.3,A
+STU-3265,Female,Science,7.0,70.1,67.6,67.6,63.2,66.1,C
+STU-3266,Male,Arts,7.4,100,87.9,94.7,100,94.2,A
+STU-3267,Female,Science,1.9,100,57.7,58.7,62.3,59.6,C
+STU-3268,Female,Arts,7.3,87.9,95.4,86.1,85.3,88.9,A
+STU-3269,Male,Arts,0.5,100,39.1,52.0,47.2,46.1,D
+STU-3270,Male,Computer Science,8.6,81.7,83.9,92.4,79.6,85.3,A
+STU-3271,Male,Arts,3.4,93.1,51.1,66.1,69.5,62.2,C
+STU-3272,Female,Commerce,6.1,77.2,67.5,63.9,75.9,69.1,C
+STU-3273,Male,Engineering,3.5,67.1,58.5,63.6,47.7,56.6,C
+STU-3274,Male,Computer Science,5.1,71.7,78.9,74.8,84.0,79.2,B
+STU-3275,Male,Engineering,6.8,99.4,89.9,90.5,90.1,90.2,A
+STU-3276,Male,Science,2.9,90.4,56.8,67.4,74.7,66.3,C
+STU-3277,Male,Computer Science,1.4,86.4,67.4,74.0,69.4,70.3,B
+STU-3278,Female,Arts,6.7,95.5,92.0,97.6,92.4,94.0,A
+STU-3279,Male,Commerce,8.6,90.6,100,89.6,86.9,92.2,A
+STU-3280,Male,Science,4.7,92.0,71.7,66.0,67.7,68.5,C
+STU-3281,Female,Science,6.5,77.4,82.0,77.1,82.4,80.5,B
+STU-3282,Female,Commerce,5.9,68.7,70.8,86.3,90.2,82.4,B
+STU-3283,Male,Science,4.0,80.2,56.3,67.1,54.5,59.3,C
+STU-3284,Female,Commerce,4.7,69.6,63.3,81.3,77.7,74.1,B
+STU-3285,Female,Science,5.0,82.6,81.8,81.0,81.5,81.4,B
+STU-3286,Male,Commerce,2.5,75.7,55.0,64.3,62.4,60.6,C
+STU-3287,Female,Engineering,3.8,86.7,58.8,67.3,60.4,62.2,C
+STU-3288,Female,Arts,5.7,84.1,71.5,74.9,,74.2,B
+STU-3289,Male,Engineering,6.3,74.8,74.7,72.6,69.7,72.3,B
+STU-3290,Male,Science,7.3,89.3,90.1,84.1,84.0,86.1,A
+STU-3291,Male,Science,9.8,63.4,98.8,100,100,99.6,A
+STU-3292,Female,Commerce,5.7,78.4,88.1,89.2,88.9,88.7,A
+STU-3293,Male,Arts,2.4,86.0,58.0,56.9,60.1,58.3,C
+STU-3294,Female,Computer Science,6.9,86.4,67.5,75.3,82.4,75.1,B
+STU-3295,Male,Computer Science,2.2,85.1,37.0,45.8,41.2,41.3,D
+STU-3296,Female,Engineering,4.0,88.3,68.6,71.7,76.2,72.2,B
+STU-3297,Male,Commerce,4.8,84.6,57.5,56.9,57.1,57.2,C
+STU-3298,Male,Commerce,4.1,89.3,63.0,72.3,60.1,65.1,C
+STU-3299,Male,Science,4.8,82.0,69.0,67.6,71.0,69.2,C
+STU-3300,Female,Engineering,4.3,97.3,62.6,68.2,63.3,64.7,C
+STU-3301,Male,Commerce,6.7,71.4,90.8,98.0,95.0,94.6,A
+STU-3302,Female,Arts,4.3,95.1,65.1,51.8,64.5,60.5,C
+STU-3303,Female,Engineering,5.8,72.7,79.0,67.7,68.4,71.7,B
+STU-3304,Female,Engineering,3.8,90.9,64.2,56.1,67.5,62.6,C
+STU-3305,Female,Commerce,5.8,59.8,71.1,81.3,70.3,74.2,B
+STU-3306,Female,Arts,2.5,80.6,54.8,60.2,60.9,58.6,C
+STU-3307,Male,Engineering,2.4,99.1,50.5,54.9,59.6,55.0,C
+STU-3308,Male,Science,5.3,91.1,68.8,68.7,69.3,68.9,C
+STU-3309,Male,Arts,5.2,68.5,66.4,65.0,66.0,65.8,C
+STU-3310,Female,Computer Science,3.9,85.7,72.2,76.9,84.9,78.0,B
+STU-3311,Female,Engineering,7.4,86.9,100,92.8,90.7,94.5,A
+STU-3312,Female,Computer Science,6.4,81.4,84.5,90.2,90.7,88.5,A
+STU-3313,Male,Computer Science,6.7,72.0,83.5,84.0,87.5,85.0,A
+STU-3314,Female,Engineering,3.7,90.8,57.8,66.0,56.5,60.1,C
+STU-3315,Male,Arts,4.1,68.8,66.1,72.4,77.2,71.9,B
+STU-3316,Male,Computer Science,4.5,74.6,54.8,54.2,53.0,54.0,D
+STU-3317,Female,Engineering,5.1,74.5,54.6,58.5,58.3,57.1,C
+STU-3318,Female,Commerce,4.5,91.6,68.5,69.3,74.7,70.8,B
+STU-3319,Male,Engineering,2.0,86.3,61.5,55.2,52.6,56.4,C
+STU-3320,Female,Science,8.5,78.9,82.6,91.1,100,91.2,A
+STU-3321,Female,Engineering,5.0,91.2,68.9,70.9,69.9,69.9,C
+STU-3322,Male,Arts,0.5,97.2,64.6,60.2,62.6,62.5,C
+STU-3323,Male,Engineering,6.5,79.2,61.2,73.2,71.3,68.6,C
+STU-3324,Female,Commerce,4.4,100,56.5,80.1,72.0,69.5,C
+STU-3325,Female,Engineering,2.9,89.3,59.0,65.8,63.0,62.6,C
+STU-3326,Female,Commerce,3.4,79.6,59.5,57.9,68.1,61.8,C
+STU-3327,Male,Computer Science,6.7,78.8,83.0,77.2,83.9,81.4,B
+STU-3328,Male,Engineering,3.1,92.7,65.6,64.9,63.2,64.6,C
+STU-3329,Male,Commerce,0.5,54.2,22.3,34.2,27.6,28.0,F
+STU-3330,Female,Engineering,3.2,76.8,65.3,65.3,54.4,61.7,C
+STU-3331,Female,Commerce,4.1,81.5,67.2,72.5,68.5,69.4,C
+STU-3332,Female,Commerce,4.7,90.2,70.4,71.9,75.4,72.6,B
+STU-3333,Male,Commerce,7.2,53.7,74.3,73.7,73.6,73.9,B
+STU-3334,Female,Arts,0.5,88.6,44.3,42.8,37.2,41.4,D
+STU-3335,Male,Arts,7.6,86.9,93.4,94.7,93.4,93.8,A
+STU-3336,Female,Arts,2.0,84.1,53.9,55.8,43.4,51.0,D
+STU-3337,Female,Engineering,5.0,69.1,58.2,67.5,66.4,64.0,C
+STU-3338,Female,Commerce,5.5,76.6,79.3,71.9,86.1,79.1,B
+STU-3339,Female,Science,5.3,91.8,64.9,71.0,64.0,66.6,C
+STU-3340,Male,Commerce,4.8,93.5,65.0,69.4,71.7,68.7,C
+STU-3341,Male,Engineering,5.0,81.7,71.3,77.7,73.5,74.2,B
+STU-3342,Male,Engineering,3.8,72.7,56.1,57.3,48.9,54.1,D
+STU-3343,Male,Science,4.9,92.5,68.4,73.4,75.5,72.4,B
+STU-3344,Female,Commerce,3.8,91.9,64.9,61.7,72.8,66.5,C
+STU-3345,Female,Commerce,3.3,75.2,49.9,60.1,49.4,53.1,D
+STU-3346,Male,Science,3.4,83.1,56.6,61.7,63.5,60.6,C
+STU-3347,Male,Engineering,2.7,70.8,58.5,52.8,58.3,56.5,C
+STU-3348,Male,Science,8.4,71.2,88.1,81.5,80.3,83.3,B
+STU-3349,Male,Commerce,2.9,77.5,44.4,59.2,56.2,53.3,D
+STU-3350,Female,Commerce,5.4,100,64.4,74.4,80.8,73.2,B
+STU-3351,Male,Commerce,8.4,85.8,87.3,94.5,98.8,93.5,A
+STU-3352,Male,Science,4.7,81.4,75.1,66.6,67.8,69.8,C
+STU-3353,Male,Engineering,5.7,77.9,66.0,66.0,67.6,66.5,C
+STU-3354,Male,Engineering,2.7,83.1,38.1,54.0,51.7,47.9,D
+STU-3355,Female,Commerce,6.5,67.7,75.7,78.9,70.9,75.2,B
+STU-3356,Female,Science,4.3,93.1,71.7,67.1,72.8,70.5,B
+STU-3357,Male,Science,4.4,70.3,59.2,64.1,59.8,61.0,C
+STU-3358,Male,Arts,7.6,73.8,79.5,82.9,74.0,78.8,B
+STU-3359,Female,Engineering,3.7,96.0,62.7,71.5,69.9,68.0,C
+STU-3360,Male,Science,4.2,99.6,58.2,63.0,57.4,59.5,C
+STU-3361,Female,Engineering,7.6,97.6,81.6,91.9,,88.3,A
+STU-3362,Female,Science,6.4,63.4,84.1,65.8,76.2,75.4,B
+STU-3363,Female,Arts,6.7,89.8,80.6,72.1,77.7,76.8,B
+STU-3364,Female,Science,10.7,82.9,100,100,100,100.0,A
+STU-3365,Female,Arts,8.9,84.1,100,98.2,100,99.4,A
+STU-3366,Female,Computer Science,6.0,72.6,68.1,73.6,77.1,72.9,B
+STU-3367,Male,Arts,6.7,84.9,65.6,70.1,72.6,69.4,C
+STU-3368,Male,Computer Science,3.7,59.7,51.8,50.6,50.4,50.9,D
+STU-3369,Male,Science,4.4,75.2,61.7,58.4,57.1,59.1,C
+STU-3370,Male,Arts,9.0,79.4,90.8,97.4,98.4,95.5,A
+STU-3371,Male,Commerce,5.6,96.3,72.0,74.8,77.1,74.6,B
+STU-3372,Female,Commerce,5.6,77.9,66.9,73.8,85.6,75.4,B
+STU-3373,Female,Engineering,6.5,93.3,75.5,74.0,69.4,73.0,B
+STU-3374,Male,Engineering,5.5,79.6,80.6,75.5,82.6,79.6,B
+STU-3375,Female,Engineering,11.7,94.3,100,100,100,100.0,A
+STU-3376,Male,Engineering,2.6,82.7,40.7,37.4,43.4,40.5,D
+STU-3377,Male,Computer Science,6.9,93.1,83.1,84.3,91.8,86.4,A
+STU-3378,Female,Computer Science,5.8,70.4,76.1,79.7,67.2,74.3,B
+STU-3379,Male,Arts,6.7,95.1,72.8,72.6,60.2,68.5,C
+STU-3380,Female,Commerce,5.3,81.4,70.7,75.4,78.8,75.0,B
+STU-3381,Female,Engineering,2.3,72.5,39.3,46.6,51.6,45.8,D
+STU-3382,Male,Commerce,7.7,97.5,92.9,99.6,93.0,95.2,A
+STU-3383,Female,Commerce,0.5,75.2,41.0,40.6,42.6,41.4,D
+STU-3384,Female,Computer Science,3.9,86.0,66.2,68.9,71.7,68.9,C
+STU-3385,Female,Arts,6.6,72.8,69.4,69.3,63.7,67.5,C
+STU-3386,Male,Commerce,4.3,86.4,62.5,61.8,59.9,61.4,C
+STU-3387,Male,Commerce,5.5,76.4,62.2,64.7,59.4,62.1,C
+STU-3388,Male,Arts,9.4,80.2,95.7,99.9,98.3,98.0,A
+STU-3389,Female,Science,6.2,71.5,75.2,90.8,77.6,81.2,B
+STU-3390,Female,Science,5.9,99.0,62.9,74.0,71.7,69.5,C
+STU-3391,Female,Computer Science,9.6,88.0,99.8,99.5,100,99.8,A
+STU-3392,Male,Arts,9.2,89.4,97.9,100,100,99.3,A
+STU-3393,Male,Commerce,7.9,100,99.8,100,100,99.9,A
+STU-3394,Male,Computer Science,7.0,83.4,79.0,83.0,72.4,78.1,B
+STU-3395,Female,Engineering,3.2,100,77.3,79.4,76.3,77.7,B
+STU-3396,Male,Computer Science,5.3,75.4,77.8,79.0,82.2,79.7,B
+STU-3397,Male,Science,7.9,79.6,79.3,67.6,79.4,75.4,B
+STU-3398,Male,Arts,0.8,85.5,47.9,34.3,42.4,41.5,D
+STU-3399,Male,Commerce,1.4,82.9,42.6,37.7,44.9,41.7,D
+STU-3400,Female,Commerce,3.5,66.7,52.0,56.1,55.4,54.5,D
+STU-3401,Female,Commerce,5.3,72.8,62.0,65.4,66.2,64.5,C
+STU-3402,Female,Computer Science,4.5,91.4,81.2,82.7,70.1,78.0,B
+STU-3403,Female,Science,7.2,52.5,88.0,92.3,86.2,88.8,A
+STU-3404,Female,Arts,8.0,82.9,88.2,100,83.0,90.4,A
+STU-3405,Female,Science,7.9,81.4,91.8,89.2,81.1,87.4,A
+STU-3406,Male,Science,6.9,81.9,81.8,77.0,69.8,76.2,B
+STU-3407,Male,Commerce,5.6,73.4,67.6,82.0,75.8,75.1,B
+STU-3408,Female,Arts,9.6,78.8,100,100,100,100.0,A
+STU-3409,Male,Commerce,0.6,73.4,55.8,65.4,69.0,63.4,C
+STU-3410,Male,Engineering,6.3,75.4,88.2,86.2,94.7,89.7,A
+STU-3411,Male,Science,7.2,71.7,78.5,87.5,,87.7,A
+STU-3412,Male,Engineering,7.3,96.0,69.4,81.5,90.2,80.4,B
+STU-3413,Female,Arts,8.3,76.6,89.1,100,91.1,93.4,A
+STU-3414,Male,Computer Science,10.3,64.9,100,100,100,100.0,A
+STU-3415,Male,Arts,5.5,96.0,79.3,62.2,62.5,68.0,C
+STU-3416,Female,Commerce,7.1,91.7,100,100,93.9,98.0,A
+STU-3417,Female,Commerce,4.2,73.3,76.1,81.9,74.8,77.6,B
+STU-3418,Female,Science,6.4,78.5,64.1,82.2,82.5,76.3,B
+STU-3419,Female,Science,6.6,82.4,80.1,77.0,75.9,77.7,B
+STU-3420,Female,Science,6.7,69.7,72.5,83.5,70.6,75.5,B
+STU-3421,Male,Arts,6.1,81.0,75.4,77.9,76.9,76.7,B
+STU-3422,Female,Commerce,5.6,74.2,100,88.5,88.8,92.4,A
+STU-3423,Female,Science,7.7,70.1,82.1,89.8,98.5,90.1,A
+STU-3424,Male,Computer Science,8.1,73.1,88.4,84.8,88.5,87.2,A
+STU-3425,Female,Engineering,4.9,69.7,60.3,61.5,65.7,62.5,C
+STU-3426,Male,Engineering,3.3,73.2,39.7,48.2,46.7,44.9,D
+STU-3427,Female,Arts,7.2,68.6,84.2,89.5,84.2,86.0,A
+STU-3428,Male,Arts,5.4,78.9,62.2,59.9,71.0,64.4,C
+STU-3429,Male,Science,6.7,67.7,71.6,88.3,82.0,80.6,B
+STU-3430,Female,Science,9.5,96.4,95.6,100,100,98.5,A
+STU-3431,Female,Commerce,7.1,80.6,80.4,68.0,85.8,78.1,B
+STU-3432,Male,Arts,6.5,100,74.5,75.0,80.5,76.7,B
+STU-3433,Female,Computer Science,6.7,74.2,64.3,74.6,68.7,69.2,C
+STU-3434,Male,Science,6.3,79.5,72.5,66.3,64.2,67.7,C
+STU-3435,Male,Science,7.1,72.0,81.1,77.6,80.7,79.8,B
+STU-3436,Male,Arts,6.9,82.7,83.5,78.4,76.7,79.5,B
+STU-3437,Female,Commerce,4.9,79.0,81.6,86.5,75.4,81.2,B
+STU-3438,Female,Engineering,4.9,68.7,60.4,66.5,63.1,63.3,C
+STU-3439,Female,Computer Science,4.7,80.1,74.5,83.6,78.1,78.7,B
+STU-3440,Male,Commerce,1.3,82.7,51.2,55.7,60.7,55.9,C
+STU-3441,Male,Arts,7.1,82.6,92.7,97.6,89.4,93.2,A
+STU-3442,Female,Science,6.5,94.2,77.1,80.3,72.4,76.6,B
+STU-3443,Female,Computer Science,6.1,73.9,72.0,71.3,64.5,69.3,C
+STU-3444,Male,Computer Science,6.6,80.5,80.6,95.0,100,91.9,A
+STU-3445,Male,Science,9.3,79.7,87.2,86.9,97.8,90.6,A
+STU-3446,Male,Arts,4.9,66.5,41.8,43.2,50.0,45.0,D
+STU-3447,Male,Science,3.6,73.2,47.8,49.0,50.6,49.1,D
+STU-3448,Female,Computer Science,2.1,84.5,59.5,64.5,58.5,60.8,C
+STU-3449,Female,Science,4.9,69.6,50.1,68.0,63.3,60.5,C
+STU-3450,Male,Engineering,2.3,78.1,53.0,58.9,40.8,50.9,D
+STU-3451,Male,Computer Science,8.4,80.2,91.9,100,,97.3,A
+STU-3452,Male,Commerce,3.5,73.1,48.8,59.9,65.6,58.1,C
+STU-3453,Female,Arts,10.5,86.7,98.8,100,100,99.6,A
+STU-3454,Female,Science,3.7,90.5,62.6,67.0,70.1,66.6,C
+STU-3455,Female,Arts,4.1,82.0,61.6,69.5,60.9,64.0,C
+STU-3456,Female,Computer Science,5.5,68.6,80.2,84.1,81.1,81.8,B
+STU-3457,Female,Computer Science,8.3,100,92.1,94.3,95.0,93.8,A
+STU-3458,Male,Engineering,6.9,80.0,75.2,81.3,83.9,80.1,B
+STU-3459,Female,Computer Science,4.5,86.9,57.9,58.2,50.4,55.5,C
+STU-3460,Female,Computer Science,1.8,64.1,49.9,67.1,65.6,60.9,C
+STU-3461,Female,Arts,4.7,87.6,52.1,49.6,55.5,52.4,D
+STU-3462,Female,Commerce,8.0,76.0,84.3,88.6,,86.7,A
+STU-3463,Female,Engineering,4.4,88.1,65.5,67.5,73.1,68.7,C
+STU-3464,Female,Engineering,7.7,89.7,80.3,80.7,85.0,82.0,B
+STU-3465,Female,Arts,4.4,75.0,78.4,73.1,80.8,77.4,B
+STU-3466,Female,Science,3.7,90.9,56.8,54.6,59.0,56.8,C
+STU-3467,Male,Science,5.9,65.1,69.4,76.7,70.3,72.1,B
+STU-3468,Male,Arts,5.3,68.4,75.5,82.1,88.2,81.9,B
+STU-3469,Male,Arts,5.3,68.6,75.9,71.1,63.1,70.0,B
+STU-3470,Male,Computer Science,9.9,74.8,95.7,100,100,98.6,A
+STU-3471,Female,Commerce,6.8,78.5,63.2,80.5,75.9,73.2,B
+STU-3472,Male,Engineering,9.6,80.3,95.0,93.8,90.9,93.2,A
+STU-3473,Male,Science,3.3,62.2,50.0,54.6,43.7,49.4,D
+STU-3474,Female,Science,5.2,82.9,69.2,78.4,72.9,73.5,B
+STU-3475,Male,Computer Science,3.0,72.9,51.3,42.6,50.9,48.3,D
+STU-3476,Female,Arts,4.8,77.9,70.5,78.6,79.9,76.3,B
+STU-3477,Male,Computer Science,5.1,90.8,71.6,78.1,71.7,73.8,B
+STU-3478,Male,Computer Science,3.1,77.6,84.5,73.3,75.1,77.6,B
+STU-3479,Female,Commerce,6.2,75.9,67.5,79.9,85.4,77.6,B
+STU-3480,Female,Computer Science,2.0,88.7,42.4,58.9,48.1,49.8,D
+STU-3481,Male,Computer Science,0.6,70.8,40.8,37.6,30.4,36.3,F
+STU-3482,Female,Computer Science,4.5,86.0,67.9,70.4,71.1,69.8,C
+STU-3483,Female,Computer Science,6.1,79.0,81.8,76.1,76.7,78.2,B
+STU-3484,Female,Science,6.1,84.6,75.0,76.7,69.3,73.7,B
+STU-3485,Female,Engineering,10.1,87.7,100,100,100,100.0,A
+STU-3486,Female,Engineering,6.6,87.4,69.2,83.3,79.1,77.2,B
+STU-3487,Female,Science,4.4,74.9,54.8,61.4,52.9,56.4,C
+STU-3488,Male,Commerce,8.6,80.1,77.7,69.4,81.2,76.1,B
+STU-3489,Male,Arts,4.7,99.3,76.0,80.0,82.1,79.4,B
+STU-3490,Female,Commerce,5.9,76.2,65.0,62.6,64.1,63.9,C
+STU-3491,Female,Arts,6.6,73.3,82.5,80.3,90.4,84.4,B
+STU-3492,Male,Engineering,3.6,84.3,56.7,58.3,60.3,58.4,C
+STU-3493,Female,Science,7.0,100,73.7,87.7,77.9,79.8,B
+STU-3494,Female,Computer Science,4.6,76.0,69.6,68.3,66.3,68.1,C
+STU-3495,Female,Computer Science,6.1,91.5,80.9,93.5,85.6,86.7,A
+STU-3496,Male,Arts,4.8,71.8,59.8,66.1,58.9,61.6,C
+STU-3497,Female,Science,2.0,73.0,56.0,55.7,62.7,58.1,C
+STU-3498,Male,Computer Science,2.6,70.1,41.1,47.7,45.0,44.6,D
+STU-3499,Female,Commerce,10.4,85.3,100,100,100,100.0,A
+STU-3500,Female,Arts,5.3,54.3,66.8,65.0,64.1,65.3,C
+STU-3004,Female,Commerce,7.6,70.6,68.1,74.7,76.9,73.2,B
+STU-3078,Male,Computer Science,4.5,74.6,71.0,72.5,,71.4,B
+STU-3121,Female,Science,1.8,81.6,47.5,54.3,47.5,49.8,D

@@ -1,0 +1,28 @@
+# Virtual environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local databases and runtime data (never commit user data / secrets)
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+*.db
+*.sqlite3
+
+# Uploaded private datasets / temp files
+uploads/
+*.log
+.env
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Caches
+.pytest_cache/
+.streamlit/cache/

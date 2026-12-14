@@ -1,0 +1,9 @@
+# Optional, heavy dependencies for the RAG embedding backend.
+# NOT required: modules/rag_engine.py falls back to TF-IDF retrieval
+# (scikit-learn, already in requirements.txt) when these are absent.
+# Install locally only if you want sentence-transformer embeddings + FAISS:
+#   pip install -r requirements-optional.txt
+sentence-transformers>=2.2.2
+faiss-cpu>=1.8.0
+# Alternative vector store (also optional, not used by default):
+# chromadb>=0.5.0
