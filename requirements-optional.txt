@@ -7,3 +7,5 @@ sentence-transformers>=2.2.2
 faiss-cpu>=1.8.0
 # Alternative vector store (also optional, not used by default):
 # chromadb>=0.5.0
+# Gradient boosting for ML compare (guarded import; excluded from cloud build):
+xgboost==2.1.3
