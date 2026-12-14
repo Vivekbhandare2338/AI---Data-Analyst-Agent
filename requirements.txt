@@ -2,6 +2,9 @@
 streamlit==1.40.2
 pandas==2.2.3
 numpy==1.26.4
+# Pin pyarrow to the version era-matching streamlit 1.40/numpy 1.26/pandas 2.2.
+# Unpinned pyarrow (latest) breaks at import on Streamlit Cloud: pyarrow.lib ImportError.
+pyarrow==17.0.0
 plotly==5.24.1
 scikit-learn==1.5.2
 openpyxl==3.1.5
