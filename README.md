@@ -2,6 +2,9 @@
 
 **Upload Data. Ask Questions. Discover Insights.**
 
+**🔗 Live demo:** [ai---data-analyst-agent-evf5bunqmtmwrkvjhtnw4y.streamlit.app](https://ai---data-analyst-agent-evf5bunqmtmwrkvjhtnw4y.streamlit.app/) ·
+**GitHub:** [Vivekbhandare2338/AI---Data-Analyst-Agent](https://github.com/Vivekbhandare2338/AI---Data-Analyst-Agent)
+
 A production-style, modular AI data-analyst web application. Upload a CSV/Excel dataset and the app
 automatically profiles it, runs exploratory data analysis, builds a schema-driven dashboard, answers
 natural-language questions with **verified calculations** (an LLM narrates — it never invents numbers),
